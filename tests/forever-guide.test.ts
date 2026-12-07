@@ -34,7 +34,7 @@ test("bundled Forever export matches its committed upstream provenance", () => {
   assert.equal(crypto.createHash("sha256").update(result.plaintext).digest("hex"), metadata.plaintextSha256);
   assert.equal(crypto.createHash("sha256").update(raw).digest("hex"), metadata.encryptedSha256);
   assert.equal(headers.filter((header) => /^#forever$/m.test(header)).length, guides.length);
-  assert.ok(names.has("60-60 Mount Hyjal"));
+  assert.ok(names.has("57-60 Mount Hyjal"));
   assert.ok(names.has("59-60 Winterspring/Silithus II"));
   assert.deepEqual([...groups].sort(), [
     "RXP Forever Dungeon Quests (A)",
