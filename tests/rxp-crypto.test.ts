@@ -27,6 +27,13 @@ test("rejects an envelope whose declared guide count is tampered", () => {
   assert.throws(() => decryptGuideFile(tamperedHeader, TAG), /guide count/i);
 });
 
+test("accepts a trailing CRLF added by a text editor", () => {
+  const plaintext = "#name One\nstep\n";
+  const encrypted = encryptForBattletag(plaintext, TAG, 40000);
+
+  assert.equal(decryptGuideFile(`${encrypted}\r\n`, TAG).plaintext, plaintext);
+});
+
 test("rejects checksum tampering, malformed grammar, and trailing garbage", () => {
   const encrypted = encryptForBattletag("#name One\nstep\n", TAG, 40000);
   assert.throws(

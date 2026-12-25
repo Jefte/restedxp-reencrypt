@@ -171,7 +171,7 @@ export function decryptGuideFile(
   raw: string,
   battletag: string,
 ): DecryptResult {
-  const envelope = raw.match(/^(\d+)\|(-?\d+):([A-Za-z0-9+/]+={0,2})%\|(\d+)$/);
+  const envelope = raw.replace(/\r?\n$/, "").match(/^(\d+)\|(-?\d+):([A-Za-z0-9+/]+={0,2})%\|(\d+)$/);
   if (!envelope) throw new Error("Invalid RXPGuides export envelope");
 
   const declaredCount = Number(envelope[1]);
