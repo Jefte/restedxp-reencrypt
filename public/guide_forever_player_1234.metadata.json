@@ -3,87 +3,100 @@
   "provenance": "public-encrypted-export-rekeyed",
   "upstreamRepository": "Inariaa/rxp_decrypter",
   "upstreamPath": "guide.txt",
-  "upstreamCommit": "cde2fe1338be927b620ce69a22cd566e0ef430ed",
-  "upstreamCommittedAt": "2026-12-04T11:11:28Z",
-  "upstreamRawUrl": "https://raw.githubusercontent.com/Inariaa/rxp_decrypter/cde2fe1338be927b620ce69a22cd566e0ef430ed/guide.txt",
-  "upstreamEncryptedSha256": "9919b355f12dcfac05b9d178e956985349faa44dbe8fc693f9923714775ee106",
+  "upstreamCommit": "53a7a8637ba1f4e20f00954d2c79f7a17e8e7407",
+  "upstreamCommittedAt": "2026-12-25T02:22:09Z",
+  "upstreamRawUrl": "https://raw.githubusercontent.com/Inariaa/rxp_decrypter/53a7a8637ba1f4e20f00954d2c79f7a17e8e7407/guide.txt",
+  "upstreamEncryptedSha256": "34b5818773040a4dea830358644046d85525908fdb9f70cd338218255fc26ffa",
   "sourceBattleTag": "haha#6767",
   "targetBattleTag": "player#1234",
   "envelopeVersion": 40000,
-  "recordCount": 227,
-  "plaintextSha256": "83a6238d4d5e3f656190470232c29cc19df12eb052807ecaf889867357a09033",
-  "encryptedSha256": "8b99b185dbc8b5ae885bd4db492d83e06cedf8e799a893c63b86d9ff3b9af888",
+  "recordCount": 225,
+  "plaintextSha256": "6f37af69e7d9beb21da9e023ae5cdecb6f49e986c6257549e48e653b1da5ffa9",
+  "encryptedSha256": "1063beaee79763d45a34c2f2d149e71a16ba0fdea9b52a08e96998c240d5c3d3",
   "semanticDiff": {
-    "added": 29,
-    "removed": 23,
-    "changed": 130,
+    "added": 19,
+    "removed": 21,
+    "changed": 205,
     "addedIdentities": [
-      "RXP Forever Dungeon Quests (A) / 50-60 / 27. Shaper's Terrace",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 46-48 Feralas/Zul'Farrak",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 49-51 Tanaris/Un'Goro/Maraudon",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 51-51 Stranglethorn Vale",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 51-52 Searing Gorge",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 52-52 Western Plaguelands",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 52-53 Felwood",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 52-53 Feralas",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 53-54 Azshara/Alcaz Prison",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 54-55 Un'Goro Crater",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 55-56 Felwood/Winterspring",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 57-58 Western Plaguelands",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 58-60 Mount Hyjal",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 50-50 Un'goro",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 55-55 Felwood/Winterspring",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 55-56 Blackrock Depths",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 56-57 Western PL",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 57-59 Mount Hyjal",
-      "RestedXP Forever Dungeon Quests (H) / 50-60 / 122 Blackmaw Hold",
-      "RestedXP Forever Dungeon Quests (H) / 50-60 / 127. Shaper's Terrace",
-      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 52-52 Azshara",
-      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 52-53 Felwood",
-      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 53-53 Azshara/Felwood",
-      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 56-57 Western Plaguelands",
-      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 57-60 Mount Hyjal",
-      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / Azshara Rework",
-      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 56-57 Western PL",
-      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 57-59 Mount Hyjal",
-      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 59-59 Winterspring/Silithus I"
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 26-27 Ashenvale",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 27-28 Blackfathom Deeps",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 28-30 Thousand Needles",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 38-39 Dustwallow Marsh",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 39-39 Razorfen Downs",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 39-40 Drowned City",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 42-43 Stranglethorn Vale",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 43-44 Tanaris/Dustwallow",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 44-45 Riverglades II/Krol'dok",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 45-46 Feralas",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 46-47 Southern Stranglethorn",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 47-48 Tanaris",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 48-49 Zul'Farrak",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 49-50 The Hinterlands",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 50-51 Maraudon",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 51-52 Alcaz Prison",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 52-53 Searing Gorge",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 53-54 Azshara",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 54-54 Felwood/Winterspring"
     ],
     "removedIdentities": [
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 46-47 Tanaris/Zul'Farrak",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 47-48 Feralas",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 49-50 Tanaris/Un'Goro",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 50-50 Stranglethorn Vale",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 50-51 Searing Gorge",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 51-52 WPL",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 52-52 Felwood",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 52-53 Feralas/Maraudon",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 53-53 Azshara",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 53-54 UnGoro Crater",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 54-55 Felwood/Winterspring",
-      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 60-60 Mount Hyjal",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 50-50 Feralas/Un'goro",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 55-56 Felwood/Winterspring",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 56-57 Blackrock Depths",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 57-59 Western PL/Eastern PL",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 60-60 Mount Hyjal",
-      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 52-52 Felwood",
-      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 53-53 Azshara",
-      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 60-60 Mount Hyjal",
-      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 56-58 Western PL/Eastern PL",
-      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 58-59 Winterspring/Silithus I",
-      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 60-60 Mount Hyjal"
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 26-28 Ashenvale",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 28-29 Blackfathom Deeps",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 29-30 Thousand Needles",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 31-31 Gnomeregan",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 38-38 Dustwallow Marsh",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 38-39 Razorfen Downs",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 42-42 Stranglethorn Vale",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 42-43 Tanaris/Dustwallow",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 43-44 Riverglades II",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 44-45 Feralas",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 45-46 Southern Stranglethorn",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 46-48 Tanaris",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 48-48 Zul'Farrak",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 48-49 The Hinterlands",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 49-50 Maraudon",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 50-50 Un'goro",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 50-51 Stranglethorn/Blasted Lands",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 51-52 Searing Gorge/Burning Steppes",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 52-53 Azshara",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 53-54 Felwood",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 55-55 Felwood/Winterspring"
     ],
     "changedIdentities": [
+      "RXP Forever Dungeon Quests (A) / 15-30 / 01. Hall of Thanes",
       "RXP Forever Dungeon Quests (A) / 15-30 / 02. Ruins of Lordaeron",
+      "RXP Forever Dungeon Quests (A) / 15-30 / 03. The Deadmines",
+      "RXP Forever Dungeon Quests (A) / 15-30 / 04. Shadowfang Keep",
+      "RXP Forever Dungeon Quests (A) / 15-30 / 05. Blackfathom Deeps",
+      "RXP Forever Dungeon Quests (A) / 15-30 / 06. The Stockade",
       "RXP Forever Dungeon Quests (A) / 15-30 / 07. Excavation Site: Wetlands",
       "RXP Forever Dungeon Quests (A) / 30-50 / 08. Gnomeregan",
+      "RXP Forever Dungeon Quests (A) / 30-50 / 09. City of Dalaran",
+      "RXP Forever Dungeon Quests (A) / 30-50 / 10. Razorfen Kraul",
       "RXP Forever Dungeon Quests (A) / 30-50 / 11. The Drowned City",
+      "RXP Forever Dungeon Quests (A) / 30-50 / 12. Scarlet Monastery",
+      "RXP Forever Dungeon Quests (A) / 30-50 / 13. Razorfen Downs",
+      "RXP Forever Dungeon Quests (A) / 30-50 / 14. Uldaman",
+      "RXP Forever Dungeon Quests (A) / 30-50 / 15. Zul'Farrak",
+      "RXP Forever Dungeon Quests (A) / 30-50 / 16. Alcaz Prison",
+      "RXP Forever Dungeon Quests (A) / 50-60 / 17. Maraudon",
       "RXP Forever Dungeon Quests (A) / 50-60 / 18. Sunken Temple",
       "RXP Forever Dungeon Quests (A) / 50-60 / 19. Blackrock Depths",
+      "RXP Forever Dungeon Quests (A) / 50-60 / 20. Lower Blackrock Spire",
       "RXP Forever Dungeon Quests (A) / 50-60 / 21. Upper Blackrock Spire",
+      "RXP Forever Dungeon Quests (A) / 50-60 / 22. Scholomance",
+      "RXP Forever Dungeon Quests (A) / 50-60 / 23. Stratholme",
+      "RXP Forever Dungeon Quests (A) / 50-60 / 24. Dire Maul (East)",
+      "RXP Forever Dungeon Quests (A) / 50-60 / 25. Dire Maul (West)",
+      "RXP Forever Dungeon Quests (A) / 50-60 / 26. Dire Maul (North)",
+      "RXP Forever Dungeon Quests (A) / 50-60 / 27. Shaper's Terrace",
       "RXP-Hyjal / Hyjal",
+      "RestedXP Alliance Mage / 21-22 Duskwood Mage AoE",
+      "RestedXP Alliance Mage / 22-26 Wetlands Mage AoE",
+      "RestedXP Alliance Mage / 26-31 Duskwood Part 2 Mage AoE",
       "RestedXP Alliance Mage / 31-33 Hillsbrad Mage AoE",
+      "RestedXP Alliance Mage / 33-60 Mage AoE",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 20-30 / 21-23 Ashenvale/Stonetalon",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 20-30 / 23-24 Wetlands",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 20-30 / 24-27 Duskwood/Redridge/Stockades",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 20-30 / 27-29 Wetlands/Excavation Site",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 20-30 / 29-30 Ashenvale",
@@ -91,6 +104,7 @@
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 30-40 / 32-33 Hillsbrad/Arathi/Dalaran",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 30-40 / 33-34 Thousand Needles",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 30-40 / 34-35 Stranglethorn Vale I",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 30-40 / 35-36 Desolace",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 30-40 / 36-38 Stranglethorn Vale II",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 30-40 / 38-39 Swamp of Sorrows",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 30-40 / 38-40 Riverglades",
@@ -101,57 +115,76 @@
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 41-43 STV/Swamp of Sorrows",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 42-44 Riverglades",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 46-46 Uldaman",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 46-48 Feralas/Zul'Farrak",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 48-49 Tanaris/Hinterlands",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 40-50 / 49-51 Tanaris/Un'Goro/Maraudon",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 51-51 Blasted Lands",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 51-51 Stranglethorn Vale",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 51-52 Searing Gorge",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 52-52 Western Plaguelands",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 52-53 Felwood",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 52-53 Feralas",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 53-54 Azshara/Alcaz Prison",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 54-55 Un'Goro Crater",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 55-56 Felwood/Winterspring",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 55-56 Winterspring",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 56-57 Burning Steppes/Blackrock Depths",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 57-58 Western Plaguelands",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 57-59 Western/Eastern Plaguelands",
+      "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 58-60 Mount Hyjal",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 59-59 Winterspring/Silithus part 1",
       "RestedXP Forever Dungeon Guide (A) / Dungeon Guide 50-60 / 59-60 Winterspring/Silithus part 2",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 22-24 Hillsbrad",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 24-25 Shadowfang Keep",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 25-26 Southern Barrens",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 26-28 Ashenvale",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 22-30 / 29-30 Thousand Needles",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 30-31 Razorfen Kraul",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 31-31 Gnomeregan",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 31-32 Hillsbrad/Arathi",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 32-33 Excavation Site: Wetlands",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 33-34 City of Dalaran",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 34-35 Shimmering Flats",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 35-37 Northern Stranglethorn",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 37-380_38-38 Swamp of Sorrows",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 38-38 Dustwallow Marsh",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 38-39 Razorfen Downs",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 39-39 Alterac/Arathi",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 30-40 / 39-40 Badlands",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 42-42 Stranglethorn Vale",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 42-43 Tanaris/Dustwallow",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 43-44 Riverglades II",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 46-48 Tanaris",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 48-48 Zul'Farrak",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 48-49 The Hinterlands",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 49-50 Maraudon",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 50-51 Stranglethorn/Blasted Lands",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 51-52 Searing Gorge/Burning Steppes",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 52-53 Azshara",
-      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 53-54 Felwood",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 40-50 / 40-42 Riverglades I",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 54-55 Un'Goro Crater",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 55-56 Blackrock Depths",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 56-57 Western PL",
+      "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 57-59 Mount Hyjal",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 59-59 Winterspring/Silithus I",
       "RestedXP Forever Dungeon Guide (H) / Dungeon Guide 50-60 / 59-60 Winterspring/Silithus II",
+      "RestedXP Forever Dungeon Quests (H) / 15-30 / 101 Ragefire Chasm",
       "RestedXP Forever Dungeon Quests (H) / 15-30 / 102 Ruins of Lordaeron",
+      "RestedXP Forever Dungeon Quests (H) / 15-30 / 103 Wailing Caverns",
+      "RestedXP Forever Dungeon Quests (H) / 15-30 / 104. Shadowfang Keep",
+      "RestedXP Forever Dungeon Quests (H) / 15-30 / 105 Blackfathom Deeps",
+      "RestedXP Forever Dungeon Quests (H) / 15-30 << !classic / 106 Razorfen Kraul",
+      "RestedXP Forever Dungeon Quests (H) / 15-30 << !classic / 107 Gnomeregan",
       "RestedXP Forever Dungeon Quests (H) / 30-50 / 108 Excavation Site: Wetlands",
+      "RestedXP Forever Dungeon Quests (H) / 30-50 / 109 City of Dalaran",
       "RestedXP Forever Dungeon Quests (H) / 30-50 / 110 Razorfen Downs",
       "RestedXP Forever Dungeon Quests (H) / 30-50 / 111 The Drowned City",
+      "RestedXP Forever Dungeon Quests (H) / 30-50 / 112 Scarlet Monastery",
       "RestedXP Forever Dungeon Quests (H) / 30-50 / 113 Uldaman",
+      "RestedXP Forever Dungeon Quests (H) / 30-50 / 114 Krol'dok Stronghold",
+      "RestedXP Forever Dungeon Quests (H) / 30-50 / 115 Zul'Farrak",
+      "RestedXP Forever Dungeon Quests (H) / 30-50 / 116 Maraudon",
+      "RestedXP Forever Dungeon Quests (H) / 30-50 / 117 Alcaz Prison",
       "RestedXP Forever Dungeon Quests (H) / 30-50 / 118 Sunken Temple",
       "RestedXP Forever Dungeon Quests (H) / 50-60 / 119 Blackrock Depths",
+      "RestedXP Forever Dungeon Quests (H) / 50-60 / 120 Lower Blackrock Spire",
       "RestedXP Forever Dungeon Quests (H) / 50-60 / 121 Upper Blackrock Spire",
+      "RestedXP Forever Dungeon Quests (H) / 50-60 / 122 Blackmaw Hold",
       "RestedXP Forever Dungeon Quests (H) / 50-60 / 122 Scholomance",
       "RestedXP Forever Dungeon Quests (H) / 50-60 / 123 Stratholme",
       "RestedXP Forever Dungeon Quests (H) / 50-60 / 124 Dire Maul (East)",
       "RestedXP Forever Dungeon Quests (H) / 50-60 / 125 Dire Maul (West)",
       "RestedXP Forever Dungeon Quests (H) / 50-60 / 126 Dire Maul (North)",
+      "RestedXP Forever Dungeon Quests (H) / 50-60 / 127. Shaper's Terrace",
       "RestedXP Forever Guide (A) / Speedrun Guide 20-30 / 21-23 Ashenvale/Stonetalon",
       "RestedXP Forever Guide (A) / Speedrun Guide 20-30 / 21-23 Stonetalon/Ashenvale",
       "RestedXP Forever Guide (A) / Speedrun Guide 20-30 / 23-24 Wetlands",
+      "RestedXP Forever Guide (A) / Speedrun Guide 20-30 / 23-24 Wetlands Hunter",
       "RestedXP Forever Guide (A) / Speedrun Guide 20-30 / 24-27 Duskwood/Redridge",
       "RestedXP Forever Guide (A) / Speedrun Guide 20-30 / 27-29 Wetlands/Hillsbrad",
       "RestedXP Forever Guide (A) / Speedrun Guide 20-30 / 29-30 Ashenvale",
@@ -159,8 +192,11 @@
       "RestedXP Forever Guide (A) / Speedrun Guide 30-40 / 32-33 Hillsbrad/Arathi",
       "RestedXP Forever Guide (A) / Speedrun Guide 30-40 / 33-34 Thousand Needles",
       "RestedXP Forever Guide (A) / Speedrun Guide 30-40 / 34-35 Stranglethorn Vale I",
+      "RestedXP Forever Guide (A) / Speedrun Guide 30-40 / 35-36 Desolace",
+      "RestedXP Forever Guide (A) / Speedrun Guide 30-40 / 35-37 Desolace",
       "RestedXP Forever Guide (A) / Speedrun Guide 30-40 / 36-38 Stranglethorn Vale II",
       "RestedXP Forever Guide (A) / Speedrun Guide 30-40 / 38-39 Swamp of Sorrows",
+      "RestedXP Forever Guide (A) / Speedrun Guide 30-40 / 38-40 Riverglades",
       "RestedXP Forever Guide (A) / Speedrun Guide 40-50 / 39-40 Alterac/Arathi",
       "RestedXP Forever Guide (A) / Speedrun Guide 40-50 / 40-40 Dustwallow Marsh",
       "RestedXP Forever Guide (A) / Speedrun Guide 40-50 / 40-40 Dustwallow Marsh2",
@@ -169,39 +205,66 @@
       "RestedXP Forever Guide (A) / Speedrun Guide 40-50 / 41-43 STV/Swamp of Sorrows",
       "RestedXP Forever Guide (A) / Speedrun Guide 40-50 / 42-44 Riverglades",
       "RestedXP Forever Guide (A) / Speedrun Guide 40-50 / 43-44 Tanaris",
+      "RestedXP Forever Guide (A) / Speedrun Guide 40-50 / 44-48 Feralas",
       "RestedXP Forever Guide (A) / Speedrun Guide 40-50 / 48-49 Tanaris/Hinterlands",
       "RestedXP Forever Guide (A) / Speedrun Guide 40-50 / 49-50 Tanaris/Un'Goro",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 50-50 Stranglethorn Vale",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 50-51 Searing Gorge",
+      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 51-51 Blasted Lands",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 51-52 WPL",
+      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 52-52 Azshara",
+      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 52-53 Felwood",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 52-53 Feralas",
+      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 53-53 Azshara/Felwood",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 53-54 UnGoro Crater",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 54-55 Felwood/Winterspring",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 55-56 Winterspring",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 56-57 Burning Steppes",
+      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 56-57 Western Plaguelands",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 57-59 Western/Eastern Plaguelands",
+      "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 57-60 Mount Hyjal",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 59-59 Winterspring/Silithus part 1",
       "RestedXP Forever Guide (A) / Speedrun Guide 50-60 / 59-60 Winterspring/Silithus part 2",
+      "RestedXP Forever Guide (H) / Speedrun Guide 22-30 / 22-24 Hillsbrad",
       "RestedXP Forever Guide (H) / Speedrun Guide 22-30 / 24-26 Southern Barrens/Stonetalon",
       "RestedXP Forever Guide (H) / Speedrun Guide 22-30 / 26-28 Ashenvale",
       "RestedXP Forever Guide (H) / Speedrun Guide 22-30 / 28-30 Thousand Needles",
       "RestedXP Forever Guide (H) / Speedrun Guide 30-40 / 30-33 Hillsbrad/Arathi",
+      "RestedXP Forever Guide (H) / Speedrun Guide 30-40 / 33-34 Shimmering Flats",
+      "RestedXP Forever Guide (H) / Speedrun Guide 30-40 / 34-35 Desolace",
       "RestedXP Forever Guide (H) / Speedrun Guide 30-40 / 35-37 Northern Stranglethorn",
       "RestedXP Forever Guide (H) / Speedrun Guide 30-40 / 37-380_38-38 Swamp of Sorrows",
       "RestedXP Forever Guide (H) / Speedrun Guide 30-40 / 38-38 Dustwallow Marsh",
       "RestedXP Forever Guide (H) / Speedrun Guide 30-40 / 38-39 Alterac/Arathi",
       "RestedXP Forever Guide (H) / Speedrun Guide 30-40 / 39-40 Badlands",
+      "RestedXP Forever Guide (H) / Speedrun Guide 40-50 / 40-42 Riverglades I",
       "RestedXP Forever Guide (H) / Speedrun Guide 40-50 / 42-42 Stranglethorn Vale",
+      "RestedXP Forever Guide (H) / Speedrun Guide 40-50 / 42-43 Tanaris/Dustwallow",
       "RestedXP Forever Guide (H) / Speedrun Guide 40-50 / 43-44 Riverglades II",
+      "RestedXP Forever Guide (H) / Speedrun Guide 40-50 / 44-45 Feralas",
+      "RestedXP Forever Guide (H) / Speedrun Guide 40-50 / 45-46 Southern Stranglethorn",
       "RestedXP Forever Guide (H) / Speedrun Guide 40-50 / 46-48 Tanaris",
+      "RestedXP Forever Guide (H) / Speedrun Guide 40-50 / 48-49 The Hinterlands",
       "RestedXP Forever Guide (H) / Speedrun Guide 40-50 / 49-50 Feralas/Un'goro",
+      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 50-51 Stranglethorn/Blasted Lands",
       "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 51-52 Searing Gorge/Burning Steppes",
+      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 52-53 Azshara",
       "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 53-54 Felwood",
       "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 54-55 Un'Goro Crater",
       "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 55-56 Felwood/Winterspring",
+      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 56-57 Western PL",
+      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 57-59 Mount Hyjal",
+      "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 59-59 Winterspring/Silithus I",
       "RestedXP Forever Guide (H) / Speedrun Guide 50-60 / 59-60 Winterspring/Silithus II",
+      "RestedXP Horde Mage AoE / 21-30 Silverpine/Hillsbrad AoE",
+      "RestedXP Horde Mage AoE / 30-36 Arathi/Alterac AoE",
+      "RestedXP Horde Mage AoE / 36-60 Mage AoE",
+      "RestedXP Riverglades (A) / 38-40 Riverglades I (Standalone Dungeon)",
       "RestedXP Riverglades (A) / 38-40 Riverglades I (Standalone Speedrun)",
+      "RestedXP Riverglades (A) / 44-45 Riverglades II (Standalone Dungeon)",
       "RestedXP Riverglades (A) / 44-45 Riverglades II (Standalone Speedrun)",
+      "RestedXP Riverglades (A) / STV QUESTS",
+      "RestedXP Riverglades (A) / Tanaris Quests",
       "RestedXP Riverglades (H) / 40-42 Riverglades I",
       "RestedXP Riverglades (H) / 43-44 Riverglades II"
     ]
@@ -212,216 +275,216 @@
       "subgroup": "15-30",
       "name": "01. Hall of Thanes",
       "identitySha256": "a301a71066ae47e57d5476a6017773c9cc0eef9ad6154c80095e404f5d76e398",
-      "plaintextSha256": "8df182bf50d54abe69dec9158e2b7f656749b14ec2795aaa94ad95d14d0244f2",
-      "normalizedPlaintextSha256": "d3ad9b5feda023e50e96313c46dcfcde823b13d00776c8153e574c0ef0a7cf92"
+      "plaintextSha256": "aa28be06875b2a27a970e8bba6c54e6fbb699685fcf07e27c0fe432d550e2d9f",
+      "normalizedPlaintextSha256": "0a71cbe948d2c3c426b8661a0b226a1ae738b15b8ee44ec1c95a989cb11b959f"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "15-30",
       "name": "02. Ruins of Lordaeron",
       "identitySha256": "6620dd225431cb147b265161002fe64d703625826d20e24d5d9e6566764956ca",
-      "plaintextSha256": "99702907e90848aa7fa3b3753f5bf0b3782b41849b2bfc7c987193f8a241a3e6",
-      "normalizedPlaintextSha256": "26624e579015466a619386125481bf011a542a8025be42fbaf3eb323a59f3b07"
+      "plaintextSha256": "a637038c5d29b47fb3795b3f74f1c4cf41af2624c925d28dc16260f8039f6545",
+      "normalizedPlaintextSha256": "8be6c9899494b8de0315ca3b44c8f460836256c1c7718d3ec26a55d50607c9c8"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "15-30",
       "name": "03. The Deadmines",
       "identitySha256": "efdcfda02c6495d0fbe7df0e19e83e6c9a2dc94557606fef3be28b2f406c2d25",
-      "plaintextSha256": "7ca5ceb7e827df5e993d1afd8f474bd7df0bc90a6d2ccdd9ae1ea94a60732cf9",
-      "normalizedPlaintextSha256": "538e50b534782305480ca081055fe8d2ab6c57c491decdc7fc897e0426012564"
+      "plaintextSha256": "bd08625e84dfbe1b48a9a8fe69137a57bfa6a511fa8dec75b6351dccf68bf0a5",
+      "normalizedPlaintextSha256": "3bd12a64d6683242ae6efe915e10b838c67ba3a95e68c9e30ce6b71ebbe764c5"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "15-30",
       "name": "04. Shadowfang Keep",
       "identitySha256": "1af9831cf8c7d9a018ce2b87de9c56776cf0a4319c86fefcec9c46b4c0f2a03b",
-      "plaintextSha256": "df2e05baa683d3bf1070e000b9a8cb5dfe32c848c75387665b7f302ffeda3153",
-      "normalizedPlaintextSha256": "ec2a5c057f3ca1ed54e540f15a394970337595b91a5300e15ff322a547cfe82f"
+      "plaintextSha256": "6a988549ff50fdcd9106b4387c65a7f49d6ebbe79615284016addd0bcf5e9d44",
+      "normalizedPlaintextSha256": "0243f79a24199d85f6bc28748bd1c4fa574676145d1c4261bd74f0049c9b9b12"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "15-30",
       "name": "05. Blackfathom Deeps",
       "identitySha256": "866be95eb5428fd9548dd753c43fa3eca0d28f75b6cde938f7a1795042caadc4",
-      "plaintextSha256": "e6ec2c55a213fe2d76fe8e7fff48857efb980d5bd9ae24cf8a485ca039830198",
-      "normalizedPlaintextSha256": "57db742614f820701e99be1574e3e1db5f241b896912b263b849e9fa21a1ea2b"
+      "plaintextSha256": "dd31aa40e56e7c012bc2f6f2fba99ff4ebabfd39012917748f244bf1d36249c6",
+      "normalizedPlaintextSha256": "925004255eb15aa4941a83f73e97d407df66f9a7c2fc1ddaf9f50fe0a1b08aa8"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "15-30",
       "name": "06. The Stockade",
       "identitySha256": "d409ca1c5b3287c5add3818dc03f785807b67270d5e1b910f58803bdfa6b63be",
-      "plaintextSha256": "c7b9cc969db760bd820bc06849b6e1a185ff02e0f90d068ecf421bd3bb9d807b",
-      "normalizedPlaintextSha256": "42ca6312b9ee328f95380756cd44e6dfb40447e4df59865c6e3c7e4800ffca09"
+      "plaintextSha256": "e0f74aac1be6bffdcd02674ffa0578ad6ae2572089505fa1a0d6fbfba83ab230",
+      "normalizedPlaintextSha256": "68a33441daa10209b5c5d6cf40988781928e4368799c4e46c1e8aa34cba1629a"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "15-30",
       "name": "07. Excavation Site: Wetlands",
       "identitySha256": "b62172be9aea7fabdcfd7dd6fff3069ac24f130ce38ebc5096393506e2115b1a",
-      "plaintextSha256": "53c8355b6f853db4816f75f2ddec823aff4a0fd4d6e955fbe31510f80eb47d00",
-      "normalizedPlaintextSha256": "8e94d208cb299e8af1e3647e607ab568c6b9c2821150d2c35f31008942493467"
+      "plaintextSha256": "1e6bce72a6ab9e0770e94ba8f2b46ec8dc88e82b06305cccebd4be377085ce95",
+      "normalizedPlaintextSha256": "2a92a11f2872347bec75077144aaebde0f888f0a4b1f83c91bfc97f6aa016526"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "30-50",
       "name": "08. Gnomeregan",
       "identitySha256": "0d29cf2923145c27b1bc668a59b254206e9c04b69a2386e8716e74611ebe4993",
-      "plaintextSha256": "b63f9aad7092062e82562428635e7308c6706d1391f88f360c35860c90fba022",
-      "normalizedPlaintextSha256": "25e1e6d89e10b9f392cd3ef1ea526790cf64adf8e5e59634206925e355ebb449"
+      "plaintextSha256": "c6d9c427564d22090b221ce01ce998a983d36693c9b382bcb11b3a76aa4f86ea",
+      "normalizedPlaintextSha256": "cd82b7334d805d9e4bd2b42d442a43335223ab121caf3ebcd230cf3fa1c500c0"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "30-50",
       "name": "09. City of Dalaran",
       "identitySha256": "fbed0512d1aa6b9af9fc46f697f2764e02a6e6e197bae9892f11274d059f1966",
-      "plaintextSha256": "ab033b253c8992b389d90686bf5d254784690112de3cea92f4f9bd5ec8714513",
-      "normalizedPlaintextSha256": "bc5200557fc60f88d1d0b1cf5d29bd4e3af1f2d94a842f840005d63ed1c02348"
+      "plaintextSha256": "afa96cfa3778a4dcf3ef4defaa86b8c0e13c4c845c488dca9d37446b8004087a",
+      "normalizedPlaintextSha256": "550296cabd72fa95af698ea15164950f0af70861ea17bb9cb772df66a8ed8e39"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "30-50",
       "name": "10. Razorfen Kraul",
       "identitySha256": "b00c967d02713b8d1d24133fc9cf7a505cdf6fea8496438e85d4dda0c2a6debc",
-      "plaintextSha256": "e1187b3ec67b4b0f59e29ec63bc17ff18f8fe65e8a4bb52722032c5c8611764c",
-      "normalizedPlaintextSha256": "6014e2a2310caf1f6811e048c31506880842d3ef460c50c90f1078f4d2628f2a"
+      "plaintextSha256": "d620c2f65e7b175c539bf247f6ff313ca3f79b9bc94bd83f18b78dc180435d5b",
+      "normalizedPlaintextSha256": "76a7ca6384302de1747cff283520c7f1109f4055b86856ca2457a3c27f4e5a1d"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "30-50",
       "name": "11. The Drowned City",
       "identitySha256": "35f077fcb3fbbb8ea74ccded6e6471c6bfb3d60f0b6dc6565fa22762b4a88f54",
-      "plaintextSha256": "17414d2f129c0ab327c14ff226da25be4dab74b8f210a98a35de1d2e2826be12",
-      "normalizedPlaintextSha256": "87f96864c0b1fee6440474917ec4ef352d845fcd02364bbd1b41c7536b1d469f"
+      "plaintextSha256": "d5b8218e2744dcb4f3f11b126d207d51ddafd4a4a2647beade0be63fe9063c94",
+      "normalizedPlaintextSha256": "f2d09d7d665089379420012d19b4c6656e40d3e1ec31a9532192f60dcd2a5a68"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "30-50",
       "name": "12. Scarlet Monastery",
       "identitySha256": "f2904908030662b0e99fd22a61012c1d21e5c372d2c88ef3c6dfb6e029a860c9",
-      "plaintextSha256": "e31c2677388f30590d3d186bfb87f3b0c175c4e39855df5040aeb7126b23d855",
-      "normalizedPlaintextSha256": "423f4fe725042149f81f10e3ced9547c70134bc4425752a71193926432de7422"
+      "plaintextSha256": "ec012c08120d608644b35274f3a1c29560be705f1550e1cde5af53111dbaeb8b",
+      "normalizedPlaintextSha256": "2b81a89ced382734eb32dc45273a189de63014c4b12a38ed328e6bf8393a8520"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "30-50",
       "name": "13. Razorfen Downs",
       "identitySha256": "cf0d0539e5b0dadaa74e8d30ae5f3e1895b1ed61402ea079b5517d80c3a34462",
-      "plaintextSha256": "d78e844a8658fe2c077d813834c5ec162069f4391dbb2b04a36943ff08c3a129",
-      "normalizedPlaintextSha256": "8f1e9d58f4abb33a52844b450da62024e244da769bbf56e89f53ad52028a6051"
+      "plaintextSha256": "17dbfb3aa27dbceebffbac799c88ca73b7edf0b3d4a6c269a8f7619cec6f1992",
+      "normalizedPlaintextSha256": "da8008215b6276c55b9fb270cbd8eda6ec8a40cc203150d7234d1ceded749485"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "30-50",
       "name": "14. Uldaman",
       "identitySha256": "413933154f4c81421ab2b725409ca571e192074e30b2e73d3a107ca01c6270e2",
-      "plaintextSha256": "dcc4b82a7d2d2bc473b4f11f704e6c09fcc2afad7a5a717e16aa4c8b04d6b865",
-      "normalizedPlaintextSha256": "736cfb21cd96aaa7d78bd5af13837d62f86d3d8ed03659d3093b75c0c8a65963"
+      "plaintextSha256": "8e378890c1f3ffd889723a818db18b9126b254422fd99e58ae24ffbcb7e5275b",
+      "normalizedPlaintextSha256": "f14967e57c2c7e879246a14826ad16787792b92e049406f71b95aae831c83a45"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "30-50",
       "name": "15. Zul'Farrak",
       "identitySha256": "ba21b66ac2dc24a7f84406753c14a144a7482f816c270fa22d7f4e2a13fe98c8",
-      "plaintextSha256": "a135a69f455a419257c97b8aa90ba2e27b30eee4aac62b9b1b58224dd198473f",
-      "normalizedPlaintextSha256": "7d16180523b27dbe382040e680bf109706fad54e343aa3b2687740f28155fb26"
+      "plaintextSha256": "88a9733b22628b76d465c54a0c425a4b1421f343ce003d5365b345ef6f92fc4c",
+      "normalizedPlaintextSha256": "289ecd9043009f2cf791c562080a2523a92069b009e4c080b24105a2e6e838ce"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "30-50",
       "name": "16. Alcaz Prison",
       "identitySha256": "2b38c27d643f6268c41e0d2af581c435976eb9ebedeeff9d6cc4f20a4031562a",
-      "plaintextSha256": "eb8516b0e40f3fc385706edf0be761675c7c3ba675380ed0979dd53ddbba1d82",
-      "normalizedPlaintextSha256": "9920289672aaf64d5bf765c4a2688a7fd6edba6f91af7ec19dc9b37dc558121f"
+      "plaintextSha256": "f8920f9a8b7f58715fbf580fbea927abcb6012fde560dae8a9296fa255853e43",
+      "normalizedPlaintextSha256": "ef13acbacfa5c4f94759673b0abdcb755623d5645e25737c46decc979e12ab01"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "17. Maraudon",
       "identitySha256": "b36f44c070b10f9e511e09e6723f6759e1c2af2acb990a2c2acee35a85688fd5",
-      "plaintextSha256": "09791a82a86a389014101d6a84626affe888d812372879c0ac5751258d6d3962",
-      "normalizedPlaintextSha256": "b12eeed417392c59f9668953f58999ebba55ada461217c5d094515f978ba0e81"
+      "plaintextSha256": "a2d1fcc556d83fe106b3aedc8235e691a9f63655c219afaf7e00081fac551a26",
+      "normalizedPlaintextSha256": "70f47081f62afa24f97ee7feb629574e721f8c5b85922a673a1611fc5afbf383"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "18. Sunken Temple",
       "identitySha256": "579a75e4b1c61e505a34f55552e2739c9186f1d3afe1c8116465aa4ab9b682b7",
-      "plaintextSha256": "f4263e494d7cad18da8b57d1989c56d1839dd4e20d7494948427806da17525bf",
-      "normalizedPlaintextSha256": "b5c9b8245ea6e803219b4efdab658fef115e06d155a5c78f209230a5c20ee6fa"
+      "plaintextSha256": "8d46787db9d4f9e55bba0b1e2c65a0fc39a68909c2f01de945f195a3e1eed44f",
+      "normalizedPlaintextSha256": "e14f44d9b3e58b2677579ed189355641d53dc5a9be8539841929e690a6c2d952"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "19. Blackrock Depths",
       "identitySha256": "a8ca4da6f5b7027cbf9c28f436f4eff056fa51a4f802acff09d6d294aebd9e15",
-      "plaintextSha256": "d7bc95ba6a582d189dd17eb140a8992e7c769ab078b45142889845cbf35aed0a",
-      "normalizedPlaintextSha256": "14da20484c55e9729462ffdd29f570a551e25965f5f4967e66873a953247d31f"
+      "plaintextSha256": "c786a93fdd6bd7bca8acd6f34a26a64b5279b06969c4df402b8245d3b38deba7",
+      "normalizedPlaintextSha256": "ff960df190d93cb7e93de4b8d24d87ba5aca88d1e950bc8661ade6d72b7ab770"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "20. Lower Blackrock Spire",
       "identitySha256": "f9fca6a7086c80bbb7489ed47efb6dcf534613eb3665de0724f6baf07a10578a",
-      "plaintextSha256": "1b93a376b49eef225634ff244adf5068552546fe10b17cdd566401536bfa114a",
-      "normalizedPlaintextSha256": "567230405cadec094a08afc752ec3e4bc977c4ee59b122602c5bec0579762a05"
+      "plaintextSha256": "599de32ef065c51c10b35e9dcc186e999c995501d204c4387f89facf66f6b92b",
+      "normalizedPlaintextSha256": "dcb0882ad362fd52fae7321c8df17134abcbcf230b555b17d7a4e9686170ca4e"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "21. Upper Blackrock Spire",
       "identitySha256": "9cfb1e3d1bf9ab80ac519ee994f5154ffa3ef579928d3a766a7988f8bf1b665f",
-      "plaintextSha256": "f0218f031f677d6805e8132449b5ce41c36b191f4cacf7e7a5eaca8b7a6bf528",
-      "normalizedPlaintextSha256": "b629d064a1aefcdef556711ebdb0e2d584e3bb095d720f8a475c360d27eec3be"
+      "plaintextSha256": "f70200c7560e4d5a8abfa625d9eef30d977872c8399dc34227984acf3c91d22e",
+      "normalizedPlaintextSha256": "bc8be643caf74279254ec8e98dba963c3fcd72662aaadfd142fc1370d7cbb13d"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "22. Scholomance",
       "identitySha256": "364de32a42499fb9d4961f7c49f4607f99ee7aa3f93cc1a431caa88970238f8c",
-      "plaintextSha256": "7a08bd701e15309bef83d6cd155c2776e13e361e3b8a7db63081451d6d97271d",
-      "normalizedPlaintextSha256": "75b7f155ac29d37a11d156617d3b13fcce765092e23d76c8e6ad5cb1cc016aea"
+      "plaintextSha256": "8d2021325170819cce8f9dfbf1add07bdee4ff3b555546429e3a07b132326677",
+      "normalizedPlaintextSha256": "1a94c4268dbe20a9e98d10c6c8d0b4a941c88bfac41dab8458172fe9eab1b07e"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "23. Stratholme",
       "identitySha256": "c3deefac87eb365e173912ce2f25990b5a1aae2b1d7588b2d942ac60b8be3479",
-      "plaintextSha256": "486f42336eb365ef40a9c629fae699145a35657c08e86af55fedc992206c5c9e",
-      "normalizedPlaintextSha256": "01278559a0147ff7d41f5e438d1a4643e9028431540411b2d311f0fd72884ab7"
+      "plaintextSha256": "49d67fcbc758c7f88381bc3ffa3ceae31232f00aa4533374f1deaee2fc8073e0",
+      "normalizedPlaintextSha256": "c64ae169128d9adbff1d720a9a128d6c526adb45b9c8477c04b7397f4c0367b9"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "24. Dire Maul (East)",
       "identitySha256": "f2420b4e705bcf55c4420d5c2ae066c0fe73195ad08a0b8728f370f9c8f24f75",
-      "plaintextSha256": "3341435390b1b2da3f1732a0dacf4ecb6affb9fb71c8168f5b5ef6123d85d357",
-      "normalizedPlaintextSha256": "9839fcdb5d3236ffba3595dd186d5a509f9af03dd44eec78ba4628b2690198d4"
+      "plaintextSha256": "9649a0740a7a139350c0c1f431d96ca42e1a0faedc5c0ba71ce60200599b63ec",
+      "normalizedPlaintextSha256": "deb4f200e7c313e6b6d486cb9f2e616457e75facb6240c93b4aaf6cf242c2e03"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "25. Dire Maul (West)",
       "identitySha256": "08c88d0d1e37931c437a794cad451a8a2aecf78d94cc9fd1b285356c3b56aa88",
-      "plaintextSha256": "451b3366de1272c43718a1877a62b10100538545b6388cd51cbdca35b6f894b5",
-      "normalizedPlaintextSha256": "3048c897d444fb11d00999bdcd5d736f4a517dd35a90f8d6cca02dc8e9d4a08b"
+      "plaintextSha256": "ec593c473311a2fc668d5b0b12fbdbf0e53665d752f1b7e1fe0e6ffe1aa1d368",
+      "normalizedPlaintextSha256": "deab45cff71d0c9145cdcb57f6b6d2071f422e5a1edc100b0482d81fac20fe3f"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "26. Dire Maul (North)",
       "identitySha256": "7724b6d6b5774d30bf35fe38105aa747f5958ac65d27b1a179b02801bc39c725",
-      "plaintextSha256": "66b22af93cfe07c23edeb18ac774a7b1482aa5a50b63a4c740bf03a9e798f169",
-      "normalizedPlaintextSha256": "2f846be6a26c468ad255b93f6ae65f02dc4dc7155230b93680dbb98f7182ef47"
+      "plaintextSha256": "1cce5efdb59001e28bc9f31561ed089c5f36a889f1cc20e1bd8fe17c4bbf7310",
+      "normalizedPlaintextSha256": "acaf92a6645f3c88b7d186b5271a4aad68923bef10294a36e286609bc53413b6"
     },
     {
       "group": "RXP Forever Dungeon Quests (A)",
       "subgroup": "50-60",
       "name": "27. Shaper's Terrace",
       "identitySha256": "b1e71f6ab4a5dbd9109e81f6808eb6804174c85fa7e5af9c11e75cddcf0aae75",
-      "plaintextSha256": "4e05fd658415965f81cf3fe5ec5b3d6d5e96d95c31532fc25795a2e064d350b8",
-      "normalizedPlaintextSha256": "009d05f4022f5dbbf6f4cd141c99d8215f16b7f013e3185ebcfdd2164961df21"
+      "plaintextSha256": "e2b8b3e79382a90ee53c7a444c90b4592825145148be5c47abbaf3f90fcce13b",
+      "normalizedPlaintextSha256": "0692e9f163f38010443029f16324fc4572d8e291e9442d7bf0632dcf11c70d41"
     },
     {
       "group": "RestedXP Forever Guide (A)",
@@ -436,1592 +499,1576 @@
       "subgroup": "15-30",
       "name": "101 Ragefire Chasm",
       "identitySha256": "00fd67886dc408721002f81b45a717595798becb0d82b56519f923237e1cb96c",
-      "plaintextSha256": "e49e97f503626c8a9f87c9ee26dcb4939b4bf20a79cacf0c7728710269df1c34",
-      "normalizedPlaintextSha256": "fe2df7454bdc9e55e11e9f5c71725e3fe184926a7af6bb1cec7ebc7fb85c4e0b"
+      "plaintextSha256": "b4612311930103b426630601d457848ab9b844e6052fee0eaae4e5ad8cd03d51",
+      "normalizedPlaintextSha256": "4c1ee240848ea82d28918ee05a74f963c31051d61be0175633b8e404579f3515"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "15-30",
       "name": "102 Ruins of Lordaeron",
       "identitySha256": "646174645a06e01b6edea7da5aa751f51795d172caf5167bf50ff64dc9e5cb3d",
-      "plaintextSha256": "88cc059ced71f7f2743a6d9388a7c0a0e39132119575a4a632ba88febe32d587",
-      "normalizedPlaintextSha256": "4541c5fc3dda53e2cb500114e810258d53a92052085065c367fb9554b66d461b"
+      "plaintextSha256": "a2beaca1341fb7a76ed3e456077e8d8cf5cf5101da1a0f2f47f1d7b2c381b314",
+      "normalizedPlaintextSha256": "01fdf53349c0405a50a56cd8d2172de36f72a9a924bfe86441ce4dbd616c7554"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "15-30",
       "name": "103 Wailing Caverns",
       "identitySha256": "0a1640df3567ead707e67610cee18b909598f8c951a35b857437f09ca9758706",
-      "plaintextSha256": "278c96a5b1326745317d6ddc282ca06a245b347ea10f35550f1e29d387a46400",
-      "normalizedPlaintextSha256": "b5dc0dc779e139dccbb06048a6e2d07eb37f79d5037f142d6ad1bfe25df7f1e4"
+      "plaintextSha256": "ff8f56704aba4b9742d4a964dfdbcf047cd4622fe0da4660317279d6ad8035b3",
+      "normalizedPlaintextSha256": "16ba0596e9c9db188665929e23579fe6876e85808e0f899997deacd0fe7dcecb"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "15-30",
       "name": "104. Shadowfang Keep",
       "identitySha256": "a732b4dcae0a12bec80f73d2772938a016e1e9c538f6970936a0a885ba374cbd",
-      "plaintextSha256": "f29b22c46851eeb577032db30e2b09af24e87def8ab81213ad570442d9a1787a",
-      "normalizedPlaintextSha256": "b1ca594373a892ff2fce2457fdc49e30821d8726b0f6b5600082045ccc127793"
+      "plaintextSha256": "9154b7cf8bb46c2df5361ecf860b0385cbc4bfcb20e3d54031ce1a9c7ed61d43",
+      "normalizedPlaintextSha256": "6e7405d6507067eba2262468bccb41f9c8e5b1313ccf6c964fad1f06368024a1"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "15-30",
       "name": "105 Blackfathom Deeps",
       "identitySha256": "5b59d0644718bb9f5ac0290bea0bcb43e3312028458dc731a95d74a28fc0e117",
-      "plaintextSha256": "3d79933aa04379c2f2b589bf1bef04ecd6a4c1b4e8dbf32e0077cb082856767d",
-      "normalizedPlaintextSha256": "dab9c26870b214314a0c7060a2271a68ee41301c2588c50274bb838302d75c78"
+      "plaintextSha256": "7a41639958a5e3f39d6a51d54df6c2dab1ddd65ffbde55e7c575e30e27bdee03",
+      "normalizedPlaintextSha256": "c81b4e2e873a0ff143cb4b06de591264862f022db47acb9a12cd9ebe617e377d"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "15-30 << !classic",
       "name": "106 Razorfen Kraul",
       "identitySha256": "d1c6bc6c728a39802615a0102e70e0f31f8af9feb15b7168ba1a4a601536a71d",
-      "plaintextSha256": "a86fbc8914da394d83ac325a424d060868be924d870688cd91ef62650f7c8f01",
-      "normalizedPlaintextSha256": "10f5c8324cd222eda17a41c2a71427036e7f85fc9d497f18486dfcfc4e6da061"
+      "plaintextSha256": "eaaacf849d611ceccab22e5c634f6214041215d7c9778f33da383abaa8020707",
+      "normalizedPlaintextSha256": "3800b91c3569beb4472ae00215ad3f906b0d83618dee83651ce66ff60459a27a"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "15-30 << !classic",
       "name": "107 Gnomeregan",
       "identitySha256": "6f651ddd6b0682ad7fd4c1951887df871c24f4d9a9a758c990e3fca04bf549f5",
-      "plaintextSha256": "c97ba67334f3a74652f0b0d6b50d3672775c85ad26b036ba355b57c477d75eb0",
-      "normalizedPlaintextSha256": "8e6a42789af9f1d9a96b8a20db4a9185553170851de5a497d059a44df97daa99"
+      "plaintextSha256": "6b4e32481eecedcf027e1188480cebdfd7b278801557b6ee3a85594fa9974e90",
+      "normalizedPlaintextSha256": "b5b6ff09b29f52f26977d0b89c2da5b501571fb5ede7e0187b17323642f12991"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "108 Excavation Site: Wetlands",
       "identitySha256": "98ad8c04ef66f1b9e2d3b3ff5b72e947177888648f74874ee2c3cec3220ccb17",
-      "plaintextSha256": "54ceea5f1c1a8cbc18b59c91cdd4a66c56f15145b91d9251ce6c293e89eda638",
-      "normalizedPlaintextSha256": "857a95eaf48a3b80577e2f5d6566577fc2f70231f1931c432507470326caa61e"
+      "plaintextSha256": "a0b4ab6be5e62f59b17afd2ec4913cd9e56347931501b11e563d2af0d2b847e7",
+      "normalizedPlaintextSha256": "6c26531d381b73c6228e57bd17e8ceac2367f4ff143c6b1aafc45d14b65319b1"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "109 City of Dalaran",
       "identitySha256": "d7591aefe42b96c78e0b3945a812a257ef8d0f1eda0ac62b649ba484f7f35b2d",
-      "plaintextSha256": "cb4908818298acd444bb0c4d11f6c5ac0ac027795c749259db72f4e168b1ff78",
-      "normalizedPlaintextSha256": "53cc0e195761961019cfe9862cea7e574f4e182a5410f4747eeccee6dff31753"
+      "plaintextSha256": "88544c1d9bac33a46b71287479e961594d5d9ec489d23da1b820bd6836a707d7",
+      "normalizedPlaintextSha256": "cdf2cf8110e3aa6e8b8c1d6b44216a10e3754718bc58ea5608333aa31fd31ed0"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "110 Razorfen Downs",
       "identitySha256": "f6d84a908a589d291c3d545ff69bffaaf473a3adea420c1fe79157d8ea56570c",
-      "plaintextSha256": "6ae7add17bcf226077eda2e412f7b3f1f9cc291debcfc86bad2f1c2cd2aab2e3",
-      "normalizedPlaintextSha256": "bc71bf2f7b3c9bcdfea6b767666f12bd94d6e423ca557656d567bc5ebf1b50d2"
+      "plaintextSha256": "01c1ff573a5dbdbfa68a153b4dedbd81a786af451447a337d2d675d5678662ce",
+      "normalizedPlaintextSha256": "7101156bc962a6f9050b7ee26719f53f52479a8f0fea680c9cb4053352859281"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "111 The Drowned City",
       "identitySha256": "45c9f6a8d6adc5d1ff3b49d7f78eab1eb7175eb3fb933ed2905dcc79ddd16b73",
-      "plaintextSha256": "873962042fe884be792b8bf4d97625e21e6df9694f250cb96351d3a5d0356d0f",
-      "normalizedPlaintextSha256": "508c3a5b655dd5131a0143bfa7d8ebde90f6f1d3e7b29eebef1a75684c6d0f85"
+      "plaintextSha256": "17f08a15bd9d7fa10dfad7024fd89c41e9a8a2b4f7bd02bc035f9375197c56b5",
+      "normalizedPlaintextSha256": "4306b1041305cdc829a773b1e0e681e581191c255b3196298bc22c6a7dce502f"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "112 Scarlet Monastery",
       "identitySha256": "5891404cf9f42419822b0b490da398826640a7176523e39302b1009cdfac919c",
-      "plaintextSha256": "f8ca6a7e1eca07739cfa60cbbf9c1853239475c28f8c1e956739cd260211e7b3",
-      "normalizedPlaintextSha256": "07928f31eb9deac6cd6c9a028473af1071711915ed1bd7aa273c2d4357870f7a"
+      "plaintextSha256": "e9c72003d223c83f22dca258c5818f1212a81fcfc5e74e05dfb8943abdc772f3",
+      "normalizedPlaintextSha256": "35f4db27f4a881e51481cc5ccd8bad301fb41ef9acddea0f75078ab6b4eb6a95"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "113 Uldaman",
       "identitySha256": "f7695fffe62ee573ed98c942cc73432967ce6d18f163324e3e51ccc281da0faf",
-      "plaintextSha256": "c5f1450c0310b1b105546219f47571ab04c6e74776be400205d0a0eb1d1cc1b0",
-      "normalizedPlaintextSha256": "d49b815feabea5976c694acf8af4110f7da363afac4b4fac02ec0e5d6dca956d"
+      "plaintextSha256": "7903706e83d5237b3a7f0520f12b080ccc1f777c6cc61f4f3bc730aea77a5b01",
+      "normalizedPlaintextSha256": "080a6b1dbf082a087eaea14155b303262bd5e342b71038b4427a06d2c6c916b8"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "114 Krol'dok Stronghold",
       "identitySha256": "d63417f75e42a1cb4b72b755ec9e07896a4eddb9fa2fbb50d28f74f97ce18a51",
-      "plaintextSha256": "8be6f4aabd05857ccb9affe1748a841a7ca3f11a1b774681479cec5fbfce247e",
-      "normalizedPlaintextSha256": "e8f12ebc1cfe2d3cc4bb31534f1497628c9b3f8b9f9e285d606bebc4d6e520ae"
+      "plaintextSha256": "0eaae5da94f45180f8d5396383a774c494f76b19e03b62c26a4c65929f6d09bc",
+      "normalizedPlaintextSha256": "3ee36df8889531e7d93f4cdfa9ad9a6d76cadaab21e3478e039729c59580b69e"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "115 Zul'Farrak",
       "identitySha256": "2ad4a7c76d57aa39286db20af8bfa99a821f1dcfe951d4299f3741bc141933ab",
-      "plaintextSha256": "fc6caae60e37f2310ce89719f41f025adf9aff4d892a90e62efaa4ae0b4cf698",
-      "normalizedPlaintextSha256": "6dbf329315da908bc7c9f4004588164f2714904192955f92e2f70e55ae9df2a2"
+      "plaintextSha256": "0456552327b490e39857b5d1d6a1888bd07539a65abfe53430bd61dd375d54cd",
+      "normalizedPlaintextSha256": "7c34339df8c2418ab752e5105c4befda64e5b1f5bdd53f8329e398a37ed3726d"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "116 Maraudon",
       "identitySha256": "0a64f1ab58c12c64876e24a4fdf849eeba423977917f43301d2b0cb1b5207efe",
-      "plaintextSha256": "898af9c73ad54cb1152866bf028f9f3f0af67ee1bb60e58bdfd0d1dee4887a26",
-      "normalizedPlaintextSha256": "a412937470c5cdc74f2238050e95087b61890b94c777f4e2b1b708d6b00277e2"
+      "plaintextSha256": "cb23bf452757324c6066fcddcef894a5beeb4fe2b4dc119eb762978abc178760",
+      "normalizedPlaintextSha256": "73e9e79a3ad020b3ee591be4cd1292d1e8ef2e4c310243cfef1631d5aba18950"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "117 Alcaz Prison",
       "identitySha256": "ee28d452a2027a06b895e0144cab1ba191bdbe5dd863302d1d5bca0041b37253",
-      "plaintextSha256": "7b8dc107cd321a18f17121ba3e34ab1d3fdf6f74baebb63a48a7a197aa06953d",
-      "normalizedPlaintextSha256": "3e789e3acde839bf9486104df04e81313f13be702e920d5cc8c9772b207419c8"
+      "plaintextSha256": "7e8cd47ae184b8b365f1ce391f39aaa807344a65198e1e00e9f9bbb20d05c136",
+      "normalizedPlaintextSha256": "67fb4eecada14d6deda9bbd4755747716d3e5331d94364a750ba9de7a67f4912"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "30-50",
       "name": "118 Sunken Temple",
       "identitySha256": "0842b7d4bdb8d5220f87073039395c07a41a51382602ac380cc0d88b4fe25e72",
-      "plaintextSha256": "09717d33a9009d9e432cc5375a0662702afd7127120eb39115d28d56164526df",
-      "normalizedPlaintextSha256": "93e31ee7a976e1495f8dbddac52952be04a1b84c6c387f6b942afc2e56676b77"
+      "plaintextSha256": "4000466ac2ce199c0ad326c2bf04514a91c70bc26c692e7e9353d4e79da6a126",
+      "normalizedPlaintextSha256": "afe0a35be6b635aa2c58ad8179a2fd6822d527affe530a9fb2d96df7cb5a89a4"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "119 Blackrock Depths",
       "identitySha256": "1585d425dfbdd87a4b2a238d035a28647bcd0927e3c71133edd53fa2fe8b598d",
-      "plaintextSha256": "37246c4ce4152ba21dc11c6ebaf1a9031b3b3c575623f5eb618ea2d09b9b68b4",
-      "normalizedPlaintextSha256": "afc20d912f639fc5ddb9204dd919525e606e89d2b3aecab290bf653cab2aa205"
+      "plaintextSha256": "772a5ea0c36600cc7c2eafe519d5065bd1513584a0a71e7986241b4cbf141b84",
+      "normalizedPlaintextSha256": "abbad60536dd1a6f98baff741d6b2f65c5b1c70c5df9720d058a389e8763a756"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "120 Lower Blackrock Spire",
       "identitySha256": "ed54a9d65a09aa8889f4002202c29710865bbdd6915af5be7824d73620b017db",
-      "plaintextSha256": "44036ecccb2d4bee7998e10e5f2b22d4626748d8cd3407f1315c0f6b773ab3e2",
-      "normalizedPlaintextSha256": "2ad8cde71883301d0a56c31e59de839f6bb4400013266e9bf16ccb13748ec374"
+      "plaintextSha256": "3352e52a63463f3ac65104e8da6f5d783a0cf5efd450959fa6ebc136dc966ed1",
+      "normalizedPlaintextSha256": "0cfdf4c6707dad6b0138b78a89b9fc1c20720419a0ebd4461c140f3b35456590"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "121 Upper Blackrock Spire",
       "identitySha256": "7ef3b3e11314d8f6fed0b07e711fb3eefe6fe2c615caf857749d3b149b9e6893",
-      "plaintextSha256": "bc9d69ef31dacf4eca24588be3217779b2d43c690f38f0387bcff9b7422704d6",
-      "normalizedPlaintextSha256": "65a99ed99406e698f17d5d7c5b5d53d4ad8a9500b2448f0f8d7f82ea31bab5cc"
+      "plaintextSha256": "f95187b4cd49f4dcf1d14c8a7594fee7838ab9729a835f9b88d6cd9edcb17c56",
+      "normalizedPlaintextSha256": "a77ac22920f0dda4a35a4b8e9f206a9aa77a4ce2ff663415a9fc4504af3c7de5"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "122 Blackmaw Hold",
       "identitySha256": "811676530cbb038e49ca17af802986954c23fc20cc2cf624467736237038512e",
-      "plaintextSha256": "0124e1a2a27449415eeebaf27096985d6a10cd0d422a1b617017c50c074fa2cf",
-      "normalizedPlaintextSha256": "3ba837d5e455cb9d12f231f253b50c7ec9e836916e61c715c1a4c5dc5385731f"
+      "plaintextSha256": "ceee8d389d0443b769ca3cbc8925c5462d1daafabe5bd4537bdfe8d072bef472",
+      "normalizedPlaintextSha256": "a5943a69bd8cc6d486e157b2f4812840d0bb38dbe4bbcd8d5fb0080caf962d1b"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "122 Scholomance",
       "identitySha256": "e2752803ba939fe40691a9fe06a7be7c21cd020b6a4b77076f8e9605df2d3b62",
-      "plaintextSha256": "17180893250e970d467bcadb82f17d651d3ca7cb589c8a5e0de88e516d7d703f",
-      "normalizedPlaintextSha256": "a0f0b1d3ce8c998b3e8d66bdcdef17ecb7f35863911f19f5892891f725f601dd"
+      "plaintextSha256": "ffb890b3ce8ad98f610878275bd3281b3b58c07ba462a1b07b6ed128e3518ad4",
+      "normalizedPlaintextSha256": "fc9e7253788d23bd8b791746792a3a3b3a2df48451eab25f67fc8474183a3f4a"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "123 Stratholme",
       "identitySha256": "6bb7876a1165e53909ee4027815580174d18f210ff0fcb6ce5edae46610ea810",
-      "plaintextSha256": "f73385e8c6c592bc64efb81ba70c295250e9d1f014516caa83bf1dc35212c462",
-      "normalizedPlaintextSha256": "13ce2aa9ebccdb2f129b0f2a529778118c0e684bd15f5dd082e3d2363ad4557e"
+      "plaintextSha256": "a9b9d85a287e74e09cd2680353fa40ae19780cf6b2cbd436d5aa5a4b09ea08b1",
+      "normalizedPlaintextSha256": "36ccaaed173d426d241372ac0b96f1a60d878a4538f479de475dba12051f3eb3"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "124 Dire Maul (East)",
       "identitySha256": "58b19ff962d529532161664702f6207693ca679c1ad98c0c40b2bd464cd3cdd2",
-      "plaintextSha256": "996d982ee58126ae69b6c1e3891c978a8c4942f08da3911ded6eddc27c9ea591",
-      "normalizedPlaintextSha256": "199659fcfb989e7f36e318fb14622358cd51211d46e275cef7a23682916e82ef"
+      "plaintextSha256": "51c6f16039da639934643fcf12a5354a0c90cb44909c27007aebec48d9f34a86",
+      "normalizedPlaintextSha256": "78ac27db56583504f2772c5af76de1658a65826fcdb3f6586a0e539b25ca972e"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "125 Dire Maul (West)",
       "identitySha256": "1697fbdfc4409d4150d7c8d25d4f7bd5c03676e2fdbab518d977e6d27347a77b",
-      "plaintextSha256": "3c36a840eb009afffec6c51ee481d0108f4487f67d2b3a36bcb0397133b7e3b5",
-      "normalizedPlaintextSha256": "aef407c6932898cb647bbf42acbb90936040d174231718e3cf4e08d843475c56"
+      "plaintextSha256": "31ab32bc3596152e89b9db285a4703105866934d401779f7689fd0e6e6866dcd",
+      "normalizedPlaintextSha256": "52cccd6fe89d773a2eec5deef185df39c0d9588db83acded040061b56506173f"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "126 Dire Maul (North)",
       "identitySha256": "f52d0e6c27564113f7a89efc30e3006855842631ab0f7c0391a6013702947f44",
-      "plaintextSha256": "4b9739ba283094e82a57503bf962beb262a75fab6168036ce53f8245534bec02",
-      "normalizedPlaintextSha256": "c7b7bde2214a3b18b4786a875d1054ff469ddec160a623395d1fe1893d971ad4"
+      "plaintextSha256": "ba2d300db4e03ceb90fbae68e5e2472e8fe34435fa5af34e86bcacfb1c391e54",
+      "normalizedPlaintextSha256": "931e478575a9c9ec7ffdeb193c42fb3994b16c26d75f2e09fd7dd0c81bc74992"
     },
     {
       "group": "RestedXP Forever Dungeon Quests (H)",
       "subgroup": "50-60",
       "name": "127. Shaper's Terrace",
       "identitySha256": "4fa5d39e98588a499f46b65af89d406dd3255d1d6936d422342d1b2c254edd7f",
-      "plaintextSha256": "c9da84d05fcc316e3bfc3b15dfa2e46ee32b38996c78561eb6841fefbc1e039a",
-      "normalizedPlaintextSha256": "828d13868f940e4155a58275ab0fc00f496c3cc6e0ffd2d5f2d0fa4745e8f252"
+      "plaintextSha256": "9fcfe944d3668846d8c96d18bb856ade77e8f324e76233dd7841753ebf1a484d",
+      "normalizedPlaintextSha256": "a187040b8db435e1db89a2dc072f62be9a93e52a5c0d792216706d00dabe25cf"
     },
     {
       "group": "RXP-Hyjal",
       "subgroup": "",
       "name": "Hyjal",
       "identitySha256": "b4ca45de75517d26a8ce381eb5a5ee14b2d824ce5e5063f1ab54fd3b6659eb33",
-      "plaintextSha256": "2129e861fc0f052089a10a9e9b99de824d9261ce70201546c3c370f49ff60670",
-      "normalizedPlaintextSha256": "d598456e94f32836e79012598d728d58bbdfbfdbe16ac825740e96e004d8101b"
+      "plaintextSha256": "32d33d2dc358bd042fedb8622adc1ce32e1c33b9c7d20eab3e42c626256368f0",
+      "normalizedPlaintextSha256": "ecbe4131c459e284dfccf9bfc0a20bff89b07b2766d67578673616a1ca5e81a4"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 20-30",
       "name": "21-23 Ashenvale/Stonetalon",
       "identitySha256": "34bf0fd6fe036a006cea7d9093a9776e431dc68d09c274ad080117773180189b",
-      "plaintextSha256": "9598503d624d6bf11762ce2464380699a73ece017ddf462708177ee0b276f89e",
-      "normalizedPlaintextSha256": "af4566b6720df901a69927a747130a74fa377f28f27aaa9fe81f8c6a7f0159d8"
+      "plaintextSha256": "640b0bc36bdf8251b83aba1a857f76a94d21ccdbf9cac414bb5acdd0c72740a6",
+      "normalizedPlaintextSha256": "b0c5905cc3739712905ccf862c08da39f7c201cca86cd71981638ea54102c55d"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 20-30",
       "name": "21-23 Stonetalon/Ashenvale",
       "identitySha256": "3db5582550d412ba642e7a11b6222700ac52efaa3c9408934ae7e0cac5cf2b76",
-      "plaintextSha256": "8359377cab9c7bd37308f209215d3b3619ca51966079415e2efce45406041ff6",
-      "normalizedPlaintextSha256": "97fe5493d8cbef730258ca8eefb77e26b503ef297d2508cba48fb7035ef85f81"
+      "plaintextSha256": "e6e5e0aac221215b5a6f93a14e1a405e3d437f936c49535c2bdb3cb2e0efd84d",
+      "normalizedPlaintextSha256": "224674c0dc60d0f4c0509c342ac948573a0004bff3e2b1c14b30e3ecd8de2d70"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 20-30",
       "name": "23-24 Wetlands Hunter",
       "identitySha256": "b9de6b7048c5cbd4154a4f2fd62c3e94e8faedeef4fcc5ef45e664306a61d0b7",
-      "plaintextSha256": "10362e0d44c13bd2e275c0cec72819b91982d0134608b0cead36cebc0ace06b9",
-      "normalizedPlaintextSha256": "9aeab7d57db7ae6cd71d307e86b50703d774ff3f0d4b7f4a8f9555c9e29402bd"
+      "plaintextSha256": "be31fb4ef1f0996655ffdb72e7717bf1d27c3532e7ee736c2d2bd5e4c82ac6d5",
+      "normalizedPlaintextSha256": "b4afc4d60fdccd3158ff97d1065f93a5b08aa3b60c3e03ce826060848c0bcc2a"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 20-30",
       "name": "23-24 Wetlands",
       "identitySha256": "a3564ae2074930449b2495257553f49f4a7b25c62ea606c221f99c1c17523ad1",
-      "plaintextSha256": "4b89e335b0703b1019b0a63fe764da711bea8b960f05dc36b89f562ffb63319d",
-      "normalizedPlaintextSha256": "67b35b444fde1852383b3792d85b313aac0f3b43805649a57552114ce80db49e"
+      "plaintextSha256": "35aa93c6a0a54ad60edbc91f12aec2fd40c3d159f71cba571bd9496f034fff29",
+      "normalizedPlaintextSha256": "b00bcb9adf56daaffec6d3fd861d7666b188b7d0f8d867445a5ae3a5f79e4dca"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 20-30",
       "name": "24-27 Duskwood/Redridge",
       "identitySha256": "e5c97958c8f3f07e1f478a5480a0e3937870c441f2d45ededc7bf6054e64cb82",
-      "plaintextSha256": "7912ecdb67b438fda185a22dd2c9cc34ec2a8efd6e8739d62b962bea217a9dac",
-      "normalizedPlaintextSha256": "826d1d47386a845f98939501d33bbcf81473e8fd86c9c95cfe27675ffe501dba"
+      "plaintextSha256": "b7b959db8e067f553018325e661edcfe9fb03be9cd0c7ed5ba82a79917dd190b",
+      "normalizedPlaintextSha256": "8b84072afb8eeb1cf138e5bd2ffec442a2a90c9fe3257b0ba91fea2019525de7"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 20-30",
       "name": "27-29 Wetlands/Hillsbrad",
       "identitySha256": "950fc2a02e5e8ac1957a6f10f3102cd5c7533c171bb689c3986a0298e68a96e9",
-      "plaintextSha256": "415bb8d43a9261e735c9ba73a9647e5537d21d8453e24a67f42add4e5a2247d3",
-      "normalizedPlaintextSha256": "431b1260285d5f42f3ccee85e27336a45690e399d7f630cbca22641ccaae5abb"
+      "plaintextSha256": "358abb40af8d2e070a83ab6d99b9206a16383fdcb377569c2390a9281073b117",
+      "normalizedPlaintextSha256": "59152696d459c036f7757f8c9b9589d076f51e2800ea31bda4ab62ab7be76dcd"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 20-30",
       "name": "29-30 Ashenvale",
       "identitySha256": "aa1c094da1c0e8b0da059bb1d21675e9659539b88171a18a591c7b79ab930820",
-      "plaintextSha256": "06642c2aea518913c02f4e4a117ce26af85fee16a07b756c40697581c28d2f75",
-      "normalizedPlaintextSha256": "ca849e2cfafe648d7ca394fa1f98154a97a9b68048df6353029e79580069396b"
+      "plaintextSha256": "92042d424cb0b18564fe928fcc807192f867eacbd5137e6d54c3a3e98ff4f196",
+      "normalizedPlaintextSha256": "7a8b4fd2f4814b9c40cbe1fc4c73426a7042f81eb126d736a612029f413c86aa"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "29-32 Duskwood",
       "identitySha256": "3cbd47e38b542fda30950f53ba8eeda1e5e263d7252a8f7944c0d358f430ab70",
-      "plaintextSha256": "8911015410c2475621d8d0f1b60172ea22d8dbbd68160edfaab4e5c2d3b4f108",
-      "normalizedPlaintextSha256": "51c646eb74fc308dba8bd157c1d699d4de113ad7652271ea20fcdab339b47f67"
+      "plaintextSha256": "86e77face37dc2535d7619486720bba2d46021d304494626f408f4517a85cb3c",
+      "normalizedPlaintextSha256": "92292480760346d152973ebda13d92f5a011d43829b958a24b9fdc10a76da1c4"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "32-33 Hillsbrad/Arathi",
       "identitySha256": "458eaa592b54c07f63a4d47e10f6605b3745278de880d18e12dc9e70df204aa7",
-      "plaintextSha256": "86e0140c450ca942b68650c2f0dc92b28da6fff5708909a2135a4e6e25ca7a3f",
-      "normalizedPlaintextSha256": "a43db97508b32641e4fe23d8726c4501e0a7ffece1aaac0464a820daff19b221"
+      "plaintextSha256": "603bb496f5f631eb9a0d6831711b0c4e520d131806fd3411fd2ffef25367138a",
+      "normalizedPlaintextSha256": "30069e5a6f4eb23d9935aa8a851384bc913c203e7c31c2b3a45731aa85df1b6b"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "33-34 Thousand Needles",
       "identitySha256": "1587d7508412c53e0d79ff8489edf8929e26354aeb9ca39c53b205eba7a81141",
-      "plaintextSha256": "287ee281961646ee98248111a67d66a83545ec401ab7677db2b5bcb3a7ef1a6e",
-      "normalizedPlaintextSha256": "e16e4645ce07dcb0f43d98eb7610425f06409a7ca7e084d94281488a36dc8e2e"
+      "plaintextSha256": "41753aa59ea8bbc33e78c278651c1e038c8859c25e23c77dff3f15413cea4e84",
+      "normalizedPlaintextSha256": "bf93a7df87f1fefcfdc440ba5830e6d2821d2af19241a21ed2607f5726825278"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "34-35 Stranglethorn Vale I",
       "identitySha256": "d686ec925c2585ed213c6934932f1259e98c96cda2feed87a7f0778d1267e9b2",
-      "plaintextSha256": "070f5dcbd10c4307a441c7fde66841d56ce5cb3734d5cde3c49a17490ab1b362",
-      "normalizedPlaintextSha256": "1541d18c87b09c138bf8a4eaa6348fb359d7db2290f7d10cd1753d0c6c37e6fd"
+      "plaintextSha256": "04d1e696bdbb4640e13f2aba1b5c45803612a8b511c060a9ec739227d5407407",
+      "normalizedPlaintextSha256": "29b4f6d0633da2ffbe448bd61c48ecef2c87c799e5cc894f03eb3d315866e784"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "35-36 Desolace",
       "identitySha256": "f282e03bf773e8ce521286c2ddeb093bf69c21c9a38a393baa67f63c6033ee65",
-      "plaintextSha256": "ac83dd74dc8f6bc0c20f30d589bc014976437582261b3b154b8bb1062880f10b",
-      "normalizedPlaintextSha256": "e88217acee854be175074a713c18e8d7fb354406eac2df30d70c5f5feedeea29"
+      "plaintextSha256": "1f67d19e806cee01170f8520e3bc01c70bf19f9610b17299a00ac6ddf822f278",
+      "normalizedPlaintextSha256": "9fafcd8e1abbe047fede78c3c14d1f640d828ea97e2da6191195e6b7e9db7b47"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "35-37 Desolace",
       "identitySha256": "eabde5de2905b88ddaeeb4a71a32d0464e28b918d88f31b774cce194f4bfe3d3",
-      "plaintextSha256": "e2565f6822a2047f632a037d77fe3ebeff52b13e1b47d3bbcf3f969763f4b6b4",
-      "normalizedPlaintextSha256": "c509941cb1a61b93ec4959970f3f6e599301386f8a0e701c7e5aa8541f6d6793"
+      "plaintextSha256": "1c39d58594f6d32e0ffcca3236f67894112f25da282fbf3f096f57b4a3e6f8a0",
+      "normalizedPlaintextSha256": "9d15d0115de9c60af6ce31ee9d79244d3b071ff41dca3d38c4c7346b5b9e1235"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "36-38 Stranglethorn Vale II",
       "identitySha256": "35383cdf418dd0011c0bb6bcca6dee95b39c9bb39496d9e0db8ba76ca89ab6af",
-      "plaintextSha256": "5bd1feaabefeb03f74f7d9a2a1cca325ce7781d56f104161e3ecf949bdbb9e7b",
-      "normalizedPlaintextSha256": "a6ab926a1e742387863fc505b690933c0b991d934df437a5776c817dbe2e8f64"
+      "plaintextSha256": "66d637dbeb93b545c7814f352e6ff284e21dd82a11542f2f0cfe0f2df2092543",
+      "normalizedPlaintextSha256": "1439bb7087697a550435996fd1b50e4e11b1061e6f6d3319c6fcfaec9291dbcf"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "38-39 Swamp of Sorrows",
       "identitySha256": "737a2dcfd9305cffe36ac0e1fabeda5b1e629c93255bb619813ff5e679f3a53c",
-      "plaintextSha256": "364ea2be0c5e12b5ca17241217ad434220bd8c6c3df25586e1efcf8761cf2147",
-      "normalizedPlaintextSha256": "f02e31a03df679ef3471a7d2868c67a29f98e2cfc36616ca34c07e410a8bb203"
+      "plaintextSha256": "4c1843788bd0d02774cc7734026963ac3ac55716a8bf56944cef89c00330d0bf",
+      "normalizedPlaintextSha256": "eb237647804ce8d47952b224453b00235cf91d7f7a838055572bfa454a5a35f9"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "38-40 Riverglades",
       "identitySha256": "555f3ca94121a7989993664877d41cb563e07311dbfb7f6d0dd0929e5ac4e863",
-      "plaintextSha256": "9e1bc96fcab5e532ad74d092e1178c557122bed67ba50610702cc8b081cb6602",
-      "normalizedPlaintextSha256": "6d5df6c69f47f39b82660cccd19a296496393048c46867cc9ba01c1897c1dd00"
+      "plaintextSha256": "6ca7f2197327042fe31d77bc12d74d471b2106d56736ed4caa8ed1e446b35e9a",
+      "normalizedPlaintextSha256": "3db892c5e99183bc896cdfda1809f3c2f7a2f5602f946e00f07f76d51d014021"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "39-40 Alterac/Arathi",
       "identitySha256": "7cff4bd0cf370921407accc92168312fe19ba4b8baccaab0f4b852ac09345e2a",
-      "plaintextSha256": "d9a72c0e07d7cc1b0f61f6e6c2bc0662e0e98b296ee22747b6854407534e2989",
-      "normalizedPlaintextSha256": "6053fb5205c85dad3d0271bdd479ffc7a082b0a05b932ec1e5685ecc76b80490"
+      "plaintextSha256": "fab3ff8b32471439801531372419aa51d85427743ebbc82cd582533c6f84c72b",
+      "normalizedPlaintextSha256": "d6f392145b8108be8cb81713d58d33b7a8a74baa9de8ccff9ce4bc14c1a1469a"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "40-41 Desolace",
       "identitySha256": "6028d68e9e2d1c367a887a7f00c16db782309230424906f27daf067dfff36fee",
-      "plaintextSha256": "b7a6414eabb757297267ed2ac836602119ae7cfd82c393045caa91a7ad4ba2ca",
-      "normalizedPlaintextSha256": "b553054eebfc58f730525ea40ce0f27fc61f0556e6ed7bb08e9f1ef9684f2433"
+      "plaintextSha256": "6d692236edd3c7d1ebf6e07462af8de2d2d914eef9a6737dccb2814428df58e0",
+      "normalizedPlaintextSha256": "f02090d65d2e440b6b5cc3cdc4485d999172950683ee0f6970c7433610569172"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "40-40 Dustwallow Marsh",
       "identitySha256": "ce50ef736d6df92de9698f0f7c3fb1111f84d83d3c971e71b446fbd7d86d145d",
-      "plaintextSha256": "cac49c64498a2aa1c4c23c2db389c7585f44bb249d6d195db5fea873aac801bf",
-      "normalizedPlaintextSha256": "08464981dc93156b6d303eb178ec01f332a3e98b21f9d772a5f246cde86dbebe"
+      "plaintextSha256": "bee7becc434840309324d9488f8d11ba1b0312d8103dc04165eef00830f93b33",
+      "normalizedPlaintextSha256": "b0effcc9f38ff8798d1258f22b2d9c2415f68c1298b49343876274bea2b83169"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "40-40 Dustwallow Marsh2",
       "identitySha256": "10417f589d0ffb744ac90f894f0c88897048afb74893db0d69fe5df7e1b78273",
-      "plaintextSha256": "878294496e43ec338e01df507dd84b256e70f1e556e531321dedb88f2b327785",
-      "normalizedPlaintextSha256": "b835c7528b5d08860bc2334b6aba18c34f915e1b0bd29a456e7065f7ed29450a"
+      "plaintextSha256": "66b62e1a123291a45c8aa556760dd0819b3c5ca0666df795c4e76e0fe8935cbd",
+      "normalizedPlaintextSha256": "4fe145e02527d77d206453b02d8d049788488511bd20a433ae48bea53f62990c"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "41-41 Badlands",
       "identitySha256": "8346e119f05a2470a31d3d1a1bc60eea65f4946e4428884912de62b673051cc4",
-      "plaintextSha256": "98386b7ae4b48dba02a3aa9d55f582ce39ecc5a88bab669688743dde9b069eda",
-      "normalizedPlaintextSha256": "bd06aac68b143edd08df08431cd823325a3e0870ba3042483f595b5da6250159"
+      "plaintextSha256": "3487ac38b3c3c194b34e700b427396bc8ac1c9ba364193575b9bea70711dc3d4",
+      "normalizedPlaintextSha256": "4e9d436d342d0b2f8e2a82229c71be5d2b83d8bcc7271548d2d54dc40c58b67e"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "41-43 STV/Swamp of Sorrows",
       "identitySha256": "b329510bf353195056d706331d6bcb890c9adc70e59497881275f465cf9df38b",
-      "plaintextSha256": "11697f9ce1076cbc4c60a239fbb2ca2066c46d249beb1a584ce2a2dfa5a4af8b",
-      "normalizedPlaintextSha256": "c3e3b7f33dac51a4256b262c99782448b87a7c5b42e3bed7f6f36c8a53367154"
+      "plaintextSha256": "258b07452dfc365438ca73e1a7f33ca0f325bef51f697c730123afc58dc3c8b6",
+      "normalizedPlaintextSha256": "7dbcf137c3b51aae4c29612db668ef6f08e70a671f71a303162da661100c2e79"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "42-44 Riverglades",
       "identitySha256": "ca1195e68d00e76eb9feb07bd76bb9f9e07a6cdf347da72e1ee2073d0f8e977d",
-      "plaintextSha256": "0c625c59fda52072ccccc20c3cc109c225067aed80b2ce8c80a1adaca6807633",
-      "normalizedPlaintextSha256": "720a16825649afda6af9110c547642d24e84eafc60358b1f526f85ef93d1272a"
+      "plaintextSha256": "f8416c7fb4fe16abdd2b56e245339fb9c50156af0deb36aeb9cbd7571ead3369",
+      "normalizedPlaintextSha256": "35f8660028a6baa9a14a23af3a4ff911ae60532d89b4ad79a2f994973b0fa0f1"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "43-44 Tanaris",
       "identitySha256": "14a6e8e3d9bd669c8e377682882bd1216e3ec8c47177d3a7a9f83580e94b91e8",
-      "plaintextSha256": "15477358b81ddbe9c0a04eac462df89bda7c7feb714242842b0efcf1fe2fd981",
-      "normalizedPlaintextSha256": "9bfb1b650d595c2cfa6c7a09d466382d13d52f1e24dea9bfb6aaeee1fbfcd4d2"
+      "plaintextSha256": "740b5ca82aa4e1874aa8d9c56e74868b72ffdb348d326cb37cb31d8b762cfcbe",
+      "normalizedPlaintextSha256": "fee8a6e33291510ed6b7163e46252caa97883ca0b7c26802ade83020f8218fa2"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "44-48 Feralas",
       "identitySha256": "1fea1ab26bb8244293c9783084223aba6b8dade0b54087940866367a21ff407e",
-      "plaintextSha256": "6a7805277189e49891b13b92b789c9ff49720f19ca09545e3de4004d1db1fa11",
-      "normalizedPlaintextSha256": "f8fc38cb6cbad7ec16a3e8b4a25353e4d387504dab44430623afd9091a12dd21"
+      "plaintextSha256": "31570fe511e02a6ca9c0ccc2d663b31177a86611db8212a0c6fa9cd91f49c41e",
+      "normalizedPlaintextSha256": "2e578cba8c91d6ca0bcb45c73e98a297a58e8b3da4120991f6170e2d91561583"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "48-49 Tanaris/Hinterlands",
       "identitySha256": "76bb0d7d99e91d3fb6669f6f4306c9284992307f2e78a4961f23615473b07367",
-      "plaintextSha256": "250fdfff2b520097ee901f137433c6b4a02637f6efb8d084b41e1804e924eb3f",
-      "normalizedPlaintextSha256": "459804d5c7571699a2f147c1358039e4d2cb248df0f12e6b706e996b47eb7402"
+      "plaintextSha256": "96437465e04f46058e3252a50704d70b109a6237cc68cc329eccc949e0a22582",
+      "normalizedPlaintextSha256": "d8301b06595847e0b082e39196afda31d25bb488d3840eb4b38cbd03f4ae5004"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "49-50 Tanaris/Un'Goro",
       "identitySha256": "a6b29ed17c15c9e0a1cbee85eaf83e7dfb7b00316bce3b41478136121af5104c",
-      "plaintextSha256": "19b5497b2eb335611109ade9508f2311db20024b54360ca0c1abbc4d9854291a",
-      "normalizedPlaintextSha256": "a8339d2193b19435de8a946c2bcc054dfd6b3820a128603927756bbcabc0579d"
+      "plaintextSha256": "2d09e982433016593479e9db7a4c064d6e00021a9a4e4510b2d19ceaf4cb9431",
+      "normalizedPlaintextSha256": "4f29956ed02fb77195c9b34a942e00e5dbe6c418ee6945c0c050f0264bee73a2"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "50-50 Stranglethorn Vale",
       "identitySha256": "f4f24cbd00bb46c7730bf12091510d875c5e4a5033d5a4362bf7b85164117dd4",
-      "plaintextSha256": "b1705db98fbdeed9daa0b1b13e9b4afbef962a3d5c3d080d649a55fa30e3eded",
-      "normalizedPlaintextSha256": "411dbb5b4efb0ca6e7ebc0da050d87458fe5bf597d2f4afc3742d99dbbf217e6"
+      "plaintextSha256": "55cba65a270c17026aad267a286ac2a247371e5be0d653415c36bebbde5c9be0",
+      "normalizedPlaintextSha256": "adb7ca054ddfb7052cd8c9d05166a8b764faf315767b477e679e85a5cbc4fa36"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "50-51 Searing Gorge",
       "identitySha256": "f5d649f9c9309064a2ee628eb1abee077eb2630008f2a492761655e1ffe60d3f",
-      "plaintextSha256": "55f835ece4c3c29f3c2d5f97ecd827a53bf824762df0f98a48ec2d6ccc3b1a9b",
-      "normalizedPlaintextSha256": "fd13184a1b79e003a3d65b8216809533d84d40a44e3292860cb3388eaabab427"
+      "plaintextSha256": "1bf91cc17059e8c1d1471e6701aedc435b22fe7cf011675b373ac545edea7c4b",
+      "normalizedPlaintextSha256": "43fd606d4e343e010cb49da6afc763de682e71aa919b9f02bd57a4438ed1c503"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "51-51 Blasted Lands",
       "identitySha256": "a0c0a8887834eb676586446c2834c0572e52dd3ae415d6a457f3a08d08f41cfe",
-      "plaintextSha256": "79bb68eb6795f7b0c9ad342479fdd7a56b84682f4fb236569928bb20ae473181",
-      "normalizedPlaintextSha256": "624d03da2aba672b475480aaea60be4f475ad090674f83605afeb32121aefcad"
+      "plaintextSha256": "dd8856b7837b0fdca95cb8d9d4f6d0225f34354e0dd7908c6828df86451b7410",
+      "normalizedPlaintextSha256": "7735f4be26c5f434d28610f64409bb600c2b60145026665536b6871b885e8db5"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "51-52 WPL",
       "identitySha256": "fb11a4955e8fb08f557c37010eb77e88ec8222880a5b56e7bf7abfa8d28ededd",
-      "plaintextSha256": "998096ba8d419c04080a98604b89a508f8c54c945347ae4c5848843b1cffbda4",
-      "normalizedPlaintextSha256": "465219ed2dbe112cab4399706313dfeeb837962eaa84aaf5bd7f68e143c1009e"
+      "plaintextSha256": "9a623393e94962d81c8755557e25e8bbe521238a24b45e0586061ea1309eb505",
+      "normalizedPlaintextSha256": "ef71ce5e8c37826bbb87c8f00c44b7dca2451eaa27b15f789e552e528ccee10f"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "52-52 Azshara",
       "identitySha256": "8c85b3d8b26175fa6d7ea4e505383376d4ff081a5bd88af42cdf2e260742f63e",
-      "plaintextSha256": "b108de8481bbadc76fe982a3ba3d9478dedb688871867550007277b086e4f9c9",
-      "normalizedPlaintextSha256": "8d56c42cecc736da6e068daa14f974c370323fbd0ff903919b7f06a99dea05c6"
+      "plaintextSha256": "38333ff954c3e6e02ea93f0df449594d5f796d90bc8d5c7940df52d4d1d631b5",
+      "normalizedPlaintextSha256": "d963d8a59902cc4453b9cd940f920f5c541208236b7a4a5fda9368c4d56f59d4"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "52-53 Felwood",
       "identitySha256": "dcda0ff71edd207580456d072d11b4433fe03a5c7e2c4576a9fe16e273c32ca8",
-      "plaintextSha256": "2d14e9e87263b22a6ff68f540fc0c21db418c5640c65daf87dfc1d15f4d82a42",
-      "normalizedPlaintextSha256": "e25092cda70cb9273976cfbf6b227e5de4b667f26c638f8fd71ee59b4ad09c75"
+      "plaintextSha256": "0cf06417c6d7e933db28e1ee71e82ae1b2b7cf19086e16c41274441d3b2156ce",
+      "normalizedPlaintextSha256": "5a86a38ebdeb1bfad87dd44683ad9631af73a3b5ec365862c5299c27bad901a4"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "52-53 Feralas",
       "identitySha256": "3f07c8a1f04b1a2e82b11b354c742c06c06af5d484da97fa2f8f4fceceee4d6a",
-      "plaintextSha256": "d38b341a657334e796f88aca23c90cbd8b2890331c0e449cb98f474bff3b52ce",
-      "normalizedPlaintextSha256": "b63daff3a3775d716d2599a467ee4c3dd1a49c3c7f34e9c52adbca8358993dd4"
+      "plaintextSha256": "a7edf3243dc1547b73478c9161f7debdeb8d80e74fb431baee057b7578e1044f",
+      "normalizedPlaintextSha256": "daaf42c907ea33ac99e81b97dce1f4c12ea9afbd3293741c12b6195fbadd9b75"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "53-53 Azshara/Felwood",
       "identitySha256": "7feb44cb1cde61f78f5b16897a281939fa55d36a0546bbe76ee7c5c0b6b225fe",
-      "plaintextSha256": "5df35d5ad71115f34b54ce0778a316ca375c7aff92c62df0ed1646367c0a2a51",
-      "normalizedPlaintextSha256": "77166086a842d371ad978925390746c22f51c56533c4f3be931a4c698a9cbdef"
+      "plaintextSha256": "ba6e01db7790460e42fd4d97f39c59edd5b90f49e3c01cc6c622a8f68f61661d",
+      "normalizedPlaintextSha256": "1fc2bc7088909f5450673994f32cbdc934c6bc6d46f925bc30b116bb8eb6b03f"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "53-54 UnGoro Crater",
       "identitySha256": "94acb74f39e8bd835c6634d6dea3eb175cb97109f252e4e604872a50a83750ec",
-      "plaintextSha256": "d5bf5295d365b3a79be747a82eeebdd757abe7797291edf1f148eb47bd86018f",
-      "normalizedPlaintextSha256": "19599575957f6be99d6ce01cdfa2c0f3298cc7cfa12149edb854c90b2c92b2e9"
+      "plaintextSha256": "b04685104071d47a54f5f4f09940c73146577b61eddf14f7d5369ea88a7f75a2",
+      "normalizedPlaintextSha256": "5961b108dfa775d6b0f8233f15119b1c51173ca04462f4a615a3ff004656dc04"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "54-55 Felwood/Winterspring",
       "identitySha256": "8bc76b46b220396d540c75a825e2936cdde478505659283f22677bae5c8172af",
-      "plaintextSha256": "87195184756c569e732d8066ef3de3754f89721dc23efe5523e65bbb841e244f",
-      "normalizedPlaintextSha256": "1ecd0283f6753b87f26ef236ad0d6d79b65dffbb31dbc74b067b194c0bcacfdc"
+      "plaintextSha256": "3c56b968e56006fb7591e5e919379abad051dfc79a5c74fc7c09c5a60f4480de",
+      "normalizedPlaintextSha256": "1b912826c0034ee1455b6dd82c9acfea963f9019acecda54d9f8c1e1b953f238"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "55-56 Winterspring",
       "identitySha256": "55e6467b872dcd8422f7265f3358cc0be4e04097bb104ff75c7f6c1dc3fa0f3f",
-      "plaintextSha256": "6d8d23c2c99d85e941bbd5ebe805f118ab0bd83976b95cf0dda256361afeea81",
-      "normalizedPlaintextSha256": "4a9c3131d2c578a0fc690eb913146ba8edfbad7b9e2b4bc7a8ad8ae9f0407e72"
+      "plaintextSha256": "c746e63c251e7965630f25055051af2e93e84843ba2efd4ef99eac30d52f9a9f",
+      "normalizedPlaintextSha256": "b7c38a67b62436b012f2d1d9a22de8890b30983c724015b18db6ce0ec2c6c588"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "56-57 Burning Steppes",
       "identitySha256": "9594959dfa55961cabec25c0d8bff7e6e02bdea54e04ed3a41275c289b08ba23",
-      "plaintextSha256": "6512c0fa04865010cd71e140d77f1d3207d37da1704741f909f8227f8f10b17e",
-      "normalizedPlaintextSha256": "97a150586993991f3f2134d27c9a72a2a2cafe52cb5300fd2b02b89ef0245476"
+      "plaintextSha256": "126360ac8b55b2fd3011cfff95e7596e43c5bca0ebb19aba33e04912c712a1ff",
+      "normalizedPlaintextSha256": "99bba376584ee84591f1e5db444855653eda4c3e47ada8568625bf2f97d932bf"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "56-57 Western Plaguelands",
       "identitySha256": "74b8597519ffc9b5245a2b326463d29417ce396623530425b0322b613c75b93e",
-      "plaintextSha256": "3849dd7f00eaf84ee49b348b269f0afec03e78ffbba4911c8c9bb262f7fde15a",
-      "normalizedPlaintextSha256": "d89d15f9aa972c8a28adb3a2fd2a84a688130418329f3731512e27f63f0c34d2"
+      "plaintextSha256": "df89cdf54205901be50df0cf5a2d4994757ba80a527f3d6ef82c9bf60cd24cbf",
+      "normalizedPlaintextSha256": "2887b39c105cb2cb1faf07e3104e189c7922c83d3f8f5563df5cd042ea4e18af"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "57-59 Western/Eastern Plaguelands",
       "identitySha256": "93d8504a8a0c2232d8784bea12f8c7e71e8a0b71d7f2067b008f164f132e43dd",
-      "plaintextSha256": "04a435ff0397f3e04424cf18eefe489126aa366366271ce895e0f93af4068048",
-      "normalizedPlaintextSha256": "79da1ca62396f7f56bda5b50c8b164776e601f14b5ceffb27b02c1da5b8a690d"
+      "plaintextSha256": "42fbaa015a0cda7b55629fb6bfa28c06ca1b84255bfd71219f4f2e6b5ab7fe65",
+      "normalizedPlaintextSha256": "15034f9a1da6d4ee1fc79abf68d7f02aa6ed3210a5b0e0554715b40458472ada"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "57-60 Mount Hyjal",
       "identitySha256": "48704f033bb1008be1de52d86306463d61b4da1425b0a9945f8b6e0f53cf0450",
-      "plaintextSha256": "82a674b7100cd8212d116cc091b161d4375049aaf73798f73a30931567625005",
-      "normalizedPlaintextSha256": "fa8b6c84b1dd2e8a9ac4d5a566257ccd395f5a959630941df6b55d82dfa5f0e3"
+      "plaintextSha256": "cf45bc7f00b46c127b59ac00295d84260dc148aa329a168ac7d7d01eddab6822",
+      "normalizedPlaintextSha256": "3ff64a15af9a15405246c3b8067834417e8103cc0e523043db070751d4f3ef73"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "59-59 Winterspring/Silithus part 1",
       "identitySha256": "7dfdd111eea6ce6c83f01a2334147ad7345e216b446ce75bf9f2cb2d3902457f",
-      "plaintextSha256": "be0ca75524ad92021872237d2305e1652cc6b8e2c3a6ca00a60d3508df896209",
-      "normalizedPlaintextSha256": "d90fad7d95c7e5a86b89709d3e71b75bad2e3da67a9c18b22ae4f1c9c26867c1"
+      "plaintextSha256": "35b8ab7eb31417b4955c80ea83997c034a2c7e36ff0c819f395dcae6e2ed67ec",
+      "normalizedPlaintextSha256": "5d211a3ce002c063461cba3d02caf611e614900eded96f38471679d14d03d6bc"
     },
     {
       "group": "RestedXP Forever Guide (A)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "59-60 Winterspring/Silithus part 2",
       "identitySha256": "0bfd0ee3f8a3c339de79fd36c6e921a321019f036abaf163f250f34ce6572650",
-      "plaintextSha256": "3d88e6396e5cc5b49e1bd4f16b69439238636ba4b3154e36f129e9613dad7de2",
-      "normalizedPlaintextSha256": "740b303292ab40cb467e3a68abbf254bbac951983e3001ef5374406d26b1f675"
+      "plaintextSha256": "c774d05a7a590ae12b4f183122d9686bcb8c9664b7daf3352c9969620358c9a5",
+      "normalizedPlaintextSha256": "a78519e79d4fac0011100e605777895ea333e6de0d9a2a158246c85a7ac96297"
     },
     {
       "group": "RestedXP Alliance Mage",
       "subgroup": "",
       "name": "21-22 Duskwood Mage AoE",
       "identitySha256": "06c2315334f21da36ef07766afbe75e2bef792a4a734663fe3bbde3180885e65",
-      "plaintextSha256": "65464027cb21bd150489f5e3e84635fd136b83c56be3de755b8ed1a46c101050",
-      "normalizedPlaintextSha256": "0043bcfa932c9c6c83c11ec94c242167d691cc807ba33ed1ea12b2a7b10bd9bf"
+      "plaintextSha256": "677ed8ec3a5b0a304ca9e0b5c27f7c723080ac7fb9e79e343e062b420314fbf8",
+      "normalizedPlaintextSha256": "64c0593609bdc0deaf0d1a8043ba505da6ed56b23a99d570da96b81921036050"
     },
     {
       "group": "RestedXP Alliance Mage",
       "subgroup": "",
       "name": "22-26 Wetlands Mage AoE",
       "identitySha256": "3b212c93f3afd7bc1bdf0877fdb61b67103840797f39f4aff5d87735999c0293",
-      "plaintextSha256": "06a121e816703d7b2d1c5d9804c16822ba4b7723b8fe469c90c9b1facdc00935",
-      "normalizedPlaintextSha256": "266d31f77e80acc93ca53bcdfe0d3b951471b79c0603050be8baeb444ddb776a"
+      "plaintextSha256": "f229f44ab93f29dd9ac518c27aab1c9c8e04305c9c167df79bdea5e55cb7e6dc",
+      "normalizedPlaintextSha256": "643a4dd282cac462cacf570402fd0ffb5904a4545dbbe4888ed31868eb70cd10"
     },
     {
       "group": "RestedXP Alliance Mage",
       "subgroup": "",
       "name": "26-31 Duskwood Part 2 Mage AoE",
       "identitySha256": "b3b5b3e5676610d23a96fd949b4bfaf9a7e870c254181629de13d5d976c89cf1",
-      "plaintextSha256": "96881cbf843460ff046eee9c9069009c5cdf90e0cbc73909eed1e6e7fd0c550c",
-      "normalizedPlaintextSha256": "36180b636c9674fe0ffe7e5a2db4b3d5ff2d26b3a0bd8e642ad3d7c91a1ba195"
+      "plaintextSha256": "ecc43cd7fc63a679ae74d0de442c6d79434196159f4d582bb077be53e3f48e27",
+      "normalizedPlaintextSha256": "b78db1fc9526fe40e61c1f68b2d0af2c91491b3ab039a26eaebc48c54f33a944"
     },
     {
       "group": "RestedXP Alliance Mage",
       "subgroup": "",
       "name": "31-33 Hillsbrad Mage AoE",
       "identitySha256": "8aa33bb95c851a7a7869936271914bd57efccdbfc4a7f06e14eb7a18bc610bb1",
-      "plaintextSha256": "ed4b4ff7fc3e69023aa21bb7adb55635780df627000019da5b0e83d7ed26b668",
-      "normalizedPlaintextSha256": "28d27a526112f6689821028bf95dcacadac2c188abc765ccb798fb0eda26f774"
+      "plaintextSha256": "c389f576cc478ebc2bf99780762c36b325f334282e4efa5d28ae9c216e971ad0",
+      "normalizedPlaintextSha256": "0f6cd19d4e9cb455766472c8264f33dc3fa22e34b6efe12a7300fb8a5592e315"
     },
     {
       "group": "RestedXP Alliance Mage",
       "subgroup": "",
       "name": "33-60 Mage AoE",
       "identitySha256": "9c12d73eb9ad492b41e1b254e36d770d2056696f95fafd2a166fbdc74e60dd7c",
-      "plaintextSha256": "cdf044541be733fcc2996c0188da50e9bdafabb3f5ed59e0c1701e07000e517b",
-      "normalizedPlaintextSha256": "6aaade79e192e0f203007b62e74d44d21f75a742e32e8754b097f97438bf402f"
+      "plaintextSha256": "3876792dbfe6ed3f33b9f52e4ab646f05dcf0dd0c6727b74510241c926566b7e",
+      "normalizedPlaintextSha256": "1b04606fe4eb0a1164d245a39a30695473430204c503add46d9b621382001214"
     },
     {
       "group": "RestedXP Riverglades (A)",
       "subgroup": "",
       "name": "38-40 Riverglades I (Standalone Speedrun)",
       "identitySha256": "f96690ee4819cc533a891b1b05af5a20ccac7576ca7a78f23b6bc99b5c016e9e",
-      "plaintextSha256": "1b33bcfa2a6b3d5d8ed33b8833ecb879a941dd42e2af28348adbdffbfb0882da",
-      "normalizedPlaintextSha256": "5106fe2256733a2ea56c124d76efb13a13013cae90dddd86e04d3fff2c75159d"
+      "plaintextSha256": "c55e4a0d3258ab99a37c549f87af7c5287e956e6f402efbfe7ffe9485db6e0d1",
+      "normalizedPlaintextSha256": "4eb62b0a51b4ea70dfd1a744dccc63ea990957c05e3a86ae859d6c0be142f0e8"
     },
     {
       "group": "RestedXP Riverglades (A)",
       "subgroup": "",
       "name": "44-45 Riverglades II (Standalone Speedrun)",
       "identitySha256": "a81815cd7d0a99f1e088c361d5dc687fc455bfde7303421d36a15f4195b89c20",
-      "plaintextSha256": "18e0ac8fb174e3fdf7be42a5483c60520842d8444789ba4ce318f9552960b24d",
-      "normalizedPlaintextSha256": "db8de9527e91d17192dd2f5357d1225c5526c9683877bd259e505a159331b355"
+      "plaintextSha256": "6c6a8d231a6c760e6897471ed7156f933f5e3bf67fc138c05160f0ec16d026e8",
+      "normalizedPlaintextSha256": "74001c85705d428063b120479db7429e88ed20a35d14fc9d26eadd82d7947ef8"
     },
     {
       "group": "RestedXP Riverglades (A)",
       "subgroup": "",
       "name": "STV QUESTS",
       "identitySha256": "54563ff2e17dad9da9cd4ba12c4e41a684bc57b74e32941d0b000e185b0fa250",
-      "plaintextSha256": "96d3c1f45ace50d57dcf4ad7007d42ae9f8f8a8ef724b56fbcb29b4adac62aae",
-      "normalizedPlaintextSha256": "678ae819831825d5c3b53db8cc1fdf7ab6806151baa761c843dfb2eaa92729f3"
+      "plaintextSha256": "f43b8feeb9134a63cdc07abbf5b9752578eb479488138641a2828520157e0a83",
+      "normalizedPlaintextSha256": "f251e9ee5792eecf00d3ed77d0487cd53e66a6239566646ae309658c0274a462"
     },
     {
       "group": "RestedXP Riverglades (A)",
       "subgroup": "",
       "name": "Tanaris Quests",
       "identitySha256": "204cc085d97a2da59d442c2efbd7c6f07112b0f7bc3e31871174eb711d33a9d2",
-      "plaintextSha256": "07e74bac657fcb338c8241abcf20606d2502013500367cdb279233ec74b8c605",
-      "normalizedPlaintextSha256": "d3e42c16dd9dfe56c7098926242adb352972b3c62748ff817b898b0fd51ebd22"
+      "plaintextSha256": "7f3d8051183d798acb0f9eccecffdfe322690eb5c612c1937d9da0d2df9540a7",
+      "normalizedPlaintextSha256": "d610c6a29209e2254b6e9b45d22d72bdfda0ccc4c2e060ffb864380c1efd6866"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "58-60 Mount Hyjal",
       "identitySha256": "1dc19b6856c256aa1d4df5e155ee99d66cebc2568b48a4c8b5a6c4725d1a41ac",
-      "plaintextSha256": "851d4bea64e0b18d641bce601e5cc028ba8bf49217efb6b3b685e05b2a0d207e",
-      "normalizedPlaintextSha256": "79a8a22713ac51c75471c4ce5675bae5feb48da255529d53f14c63e05987d68c"
+      "plaintextSha256": "8de5e69e52f5dda0f760a4fec2d00342297a8aa79c0a40921a7a0fad632675dc",
+      "normalizedPlaintextSha256": "af1766c7e93093c462718ae2caa21365682bcc3bb16d5dcadb948aabe0423ffb"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 20-30",
       "name": "21-23 Ashenvale/Stonetalon",
       "identitySha256": "89a763fa2f004b932aced150b28b0f446444743edfe42d5cb40e0a30b560522b",
-      "plaintextSha256": "b0c063123d83230b6d1e734a26883d50ae7f07d21deb6d44b3abc709952ed349",
-      "normalizedPlaintextSha256": "d9339ab2aa26e1ab24c8a52e49f0a5e81af466d0015e778e51adbe42657fc81a"
+      "plaintextSha256": "903720010034268d2f402d00a51e5cb320336fb70f26cc9685392d03b1c83bba",
+      "normalizedPlaintextSha256": "d160675465b0e7edc57727c79be8bb73fe60a2b09845fddf6512464b747cfedf"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 20-30",
       "name": "23-24 Wetlands",
       "identitySha256": "95b17daeaae7b411c69bc61c6c4cd94117ed22a7df9c650259ff04476a904101",
-      "plaintextSha256": "8007995dcf95bdfa09cec8b0efee1ddd3cb86533da4c07bf1284e3229dbe5689",
-      "normalizedPlaintextSha256": "eaedd399197b2bc5db6d4b32a98a2a3805ccbf51862f036c4fec32a5ecd9a6af"
+      "plaintextSha256": "a6f7f397d93a181e505b93a4ff73e6717d29859953e46222fd3748ddb6b64038",
+      "normalizedPlaintextSha256": "6446df3ccfdda527aba7b6c46a9c89a3ffbed5d3d366945b7f0cb6b14e3b06de"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 20-30",
       "name": "24-27 Duskwood/Redridge/Stockades",
       "identitySha256": "72dc2455d04b43d19a5ec1398519bf1276d1f8c0d01e291d78d2eefd1e9e54d5",
-      "plaintextSha256": "2e04be55d101efa6bd0933d056a8567a6e06b7d70948203d7a309c9a6ce361a4",
-      "normalizedPlaintextSha256": "82c734868975555785e7853cc5b8aad624d6864208a3bc7fa1c74383daea5c04"
+      "plaintextSha256": "54ab02675feb6a5654acd1225ccdcfff2f80b5cadc0d04138de1b1546f84bfb4",
+      "normalizedPlaintextSha256": "b194cdbcdec039ce11b9f80600f307144ee76c9a2f91a6da866977c98626e39a"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 20-30",
       "name": "27-29 Wetlands/Excavation Site",
       "identitySha256": "94b52f8831c1fdb6c6e452f6d4b9e8aa17902ef9e3634160b5879e8ea2aaab7c",
-      "plaintextSha256": "b07e13b17ff9c66955074597fa6e4ac6f707119fd3f30e66e9eab1beb67e0e41",
-      "normalizedPlaintextSha256": "a510bc14f563f2034478c24ae6780e9d1f03b29e992677b2822ef83c7298cd21"
+      "plaintextSha256": "57b0ee15b0829820f2069edba56d54175299a0e029cffeff3e6acd8cfa70e3c9",
+      "normalizedPlaintextSha256": "96ac7f2a7806ad567af410f6bfd1011713b80d783b9ed6b085aef9261e472b75"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 20-30",
       "name": "29-30 Ashenvale",
       "identitySha256": "cf6b8eb822acdab013dc31aeb5f833526c08002bafaa8cc94a5ea0bbbd8c71ff",
-      "plaintextSha256": "44b7935db76927d227f251d07379b0b464c7a8e38b454acbcedaae62046f2e6b",
-      "normalizedPlaintextSha256": "bf7d76c64cdcc32b698707f53d3347a3824ca7a6a65ffcea975d1f6b91532490"
+      "plaintextSha256": "810754f43ac6a7f63689ed250013a4887a5022ecbbe2ad2eef62614174e5911d",
+      "normalizedPlaintextSha256": "0bbce7e7393ff37850a48ae5b7b22baf28c2448231d84af933b1d08f310b9294"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "30-32 Duskwood/Gnomeregan",
       "identitySha256": "7550570a9ff4fb249bd2c80ecae3ac96a367157f5f2b3fd4565dc8bf5a085f70",
-      "plaintextSha256": "330f2187bfb74e05fd8891342cee807ae28e4a8c1330b5a5ab9d22f4297e7fb1",
-      "normalizedPlaintextSha256": "9ff5f015e3827311c652cd05e50753e3746adddb3aed3d8b289f89eaeb350edf"
+      "plaintextSha256": "91b8cf7d0049f33f987c154679d2417c0fee0919b8865ce891d25fd93f7566ee",
+      "normalizedPlaintextSha256": "27b9b903cd3df585ecbbd478a65d0b8331871d88e443bf365d71127d78e1a8ca"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "32-33 Hillsbrad/Arathi/Dalaran",
       "identitySha256": "af5d5c6b6e54733e69341b6e51e6bc8429214beace5dc02b606d696597de26eb",
-      "plaintextSha256": "d0dddaac2bc61ca3b7cd68705aba41e5ba96ffbe2abb751d656f16850af79d37",
-      "normalizedPlaintextSha256": "420c522a11b36e69aa18e41e289658a03f88a241f33df19ab7fd3edc0860a104"
+      "plaintextSha256": "e1499436c8bd24f5273efb7ebf392c96b4b844193413cf906c8bcd3b71ef1d31",
+      "normalizedPlaintextSha256": "128a7578801247c1d5c3b4ee9ad10bd662dd961f701ea0b2d735f8f8cdf9346d"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "33-34 Thousand Needles",
       "identitySha256": "fcfebe118f3dd90175901eaf651396d71ab8b9bdf971eb4a1ac8a2d8f0927d64",
-      "plaintextSha256": "ae222038d7eb379346ac7f0e0706b320ba1fc9036f48a73061d764ae04d63bac",
-      "normalizedPlaintextSha256": "b00a1c74771b25554555c7dd8a4aade69dd02ed5bb1e112125fc95e602750f27"
+      "plaintextSha256": "66d09fbf416c9a85133aa07bddaa1a971f69ea5c3e82de7a37996f0420b31e65",
+      "normalizedPlaintextSha256": "86755cb9cd1d5d849bf1485529810c1d37123a8e67dc9e97eaef3633c984ca40"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "34-35 Stranglethorn Vale I",
       "identitySha256": "dc71cc2c4a6990a6f7a1eb18119a092923155a9632cdc65e3d46c27b9c4822f7",
-      "plaintextSha256": "7c7c1ce1551af06a04d51c73e8d45d979add0f35f2a2f7660ea0aa09a4a19e83",
-      "normalizedPlaintextSha256": "97e187afd6c030c22ace7781ca8bb5ceffcfa1b83e1ce8c2aec375acc7a3e209"
+      "plaintextSha256": "74874e05b536c174e4ce7ea055b956f7ed4ea75e6139a371f00dc5b1e7a9470c",
+      "normalizedPlaintextSha256": "9f678e4a2efa0baa4478e3bcc9568486ae76fc1764388cd0c957c29a15433087"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "35-36 Desolace",
       "identitySha256": "52685dd4672b8463bcd08bb8b9a9b92e1c1f7b49b48d3fdbe0a28d1335fc4fbb",
-      "plaintextSha256": "1919ce1e31ee7e6da84ffe1a8ab4810a8beeb50cf99731a2a27b15d41f0919c5",
-      "normalizedPlaintextSha256": "5a31574ebf827a6ac79f95ce1262a51b9878feee934084aeedcb348b1da56ecd"
+      "plaintextSha256": "0ef9272f3c43eabd66f12436784545114f3b6f69ed84e244a45adeec485308cb",
+      "normalizedPlaintextSha256": "6147cd9d1f8484f38c376d9a02847713db464d57af0dfb7c88f0c9d548015255"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "36-38 Stranglethorn Vale II",
       "identitySha256": "fa11cf16273a0da1f27dadbba832842bcf166cb6332d31a17a0ef8a75511309a",
-      "plaintextSha256": "28e74c064ae4c430d5e939e66d1de11c10780818229af3fd7431f2796b4c8525",
-      "normalizedPlaintextSha256": "c8f0c168e261c794b4581c63cfeadccd6ab1351bb74295237e21245c35620ca0"
+      "plaintextSha256": "0418401cb5848d5e87832af30bda8c3d1200c1585503a4eb075f4e4c9407c16d",
+      "normalizedPlaintextSha256": "63de42ff952d742e53c39477294c5614b8455a846a6d174117b6791e676b2cee"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "38-39 Swamp of Sorrows",
       "identitySha256": "5ac30ce0a240041caeef60e1d616eaa131a614eddfdeb32e3dea7c5822b8e4cc",
-      "plaintextSha256": "bce4b2fa5baa8dd463223fd96f1ffed979c0ad34dee6798e57a077ce89374877",
-      "normalizedPlaintextSha256": "930afe590094474c4d0bfea470e7b3b41d6773da35347fa4150d01dc67ede182"
+      "plaintextSha256": "4bbe6fd09d2a3ee424e611b7b5cf02d8865210ee656380ddc36e695cd12f0e27",
+      "normalizedPlaintextSha256": "5e5dd091a7353827f772a9b19fdd5679122b899a18e87b73a7ccda196e741d5d"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "38-40 Riverglades",
       "identitySha256": "bf7a95e814364f79994014e5c9ac6de8708bb391f923fe8f59b974196b7d54e9",
-      "plaintextSha256": "a8e98b09c82a9a1f6f73b9f9de5dc3dbf40f74d4ac02cd3c18b5335a0010ef5f",
-      "normalizedPlaintextSha256": "1b271be5f9e4b3f8b1dd66bc72893e8f59aa0296caa28e34164446cb339ef830"
+      "plaintextSha256": "53c7cbffc69116cff08e6114a0c6d31c4ce5a878e92556c06430076156cadac1",
+      "normalizedPlaintextSha256": "b93a62f137aa8438aeeb9eeed4e4e6dfc58753705a01c48f929d5bb432b831d4"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "39-40 Alterac/Arathi",
       "identitySha256": "d8234653ae5bf792d3610d90aa5920d2f8d4e887962feb20e850620b1d369eae",
-      "plaintextSha256": "6c18efffd56e4908087f33463d4d40df3d6df93ce62de85969963d6a1a71a8e2",
-      "normalizedPlaintextSha256": "f0ee1e6408485d9f33a22cc27cd6a1d06384aa7f8d2b959a682af0a7df1da7d9"
+      "plaintextSha256": "0e98aa9221e2b30e475a5653df5768998d7f9958eeceece2eaf6ed8d38fbb202",
+      "normalizedPlaintextSha256": "4e65f365dc817a58b1ed9d0960dd3da44718e74eabd99399b5248aeb484c560c"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "40-40 Dustwallow Marsh/RFD",
       "identitySha256": "3399b34c13acdfc6bb4fde48ae58b7fb81a5046a17f89abd87d6278f6b8015f9",
-      "plaintextSha256": "12b0982bb3766691fbfa7a39a66eafdbc044b6027a8ba5e0e28f489ed3286181",
-      "normalizedPlaintextSha256": "9e58893ee247fee8caa229188458154c06ed9bfb2b1299f7e3074b0af73016ff"
+      "plaintextSha256": "48f51630eb8d35acd66fa9b59827ee8f161f95cd70a28c935dd9bf42d9d83f5e",
+      "normalizedPlaintextSha256": "1f928eda3523ac64550a00c0bbc7ff5872fea8c90225ab0fe1a04b0638b4bcf2"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "40-41 Desolace",
       "identitySha256": "3d1a53718a12034b0b4212167749d8ee57b62b3fc778fe92e8f27866627ff69a",
-      "plaintextSha256": "c85fae7cb8952734d2860d4aefe1a5caed22667e70317b93f95ac56122ab99c2",
-      "normalizedPlaintextSha256": "41e7e1fb0c8667c362c398e939d19069baf3aacecae5d8aeb8ac861c038527c3"
+      "plaintextSha256": "dd519ff71a7ff86989ad23d2a4b4ebf791af6ef7236242e5950b00d8ca3dcee2",
+      "normalizedPlaintextSha256": "c527ccf7ed20107e3f2b3d3d34f54b0735b2847049f814b7a8a0e217021a1305"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "41-41 Badlands",
       "identitySha256": "25abc58aa6bdd881388d272c0d0a58be61db77ca1ce19e8e5bca88277b55837f",
-      "plaintextSha256": "5a89e605e60b33475b75ae1936ac46280fd60d5762dc755411c52fe1e572cf72",
-      "normalizedPlaintextSha256": "d1d309f0e9c2c68d27d173e881ed0f203b09080f84a481f83a58371da91d68f2"
+      "plaintextSha256": "b456c13be18266d1adf460777b47caa09565bf1aa77c8ed88db03aae17b1c3c1",
+      "normalizedPlaintextSha256": "f827f204685025045906c7eac289ab94a3626c90319fd65ce154e505f5d1203a"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "41-43 STV/Swamp of Sorrows",
       "identitySha256": "2f3676bf60e329f2f975fc1dbff8c0158c91967038ab779254c04d77a8770f13",
-      "plaintextSha256": "3e4af2d92a3edcbee75d0cf1132b2e5c14efb70e93c1a8adc5d7a3732d8ed48b",
-      "normalizedPlaintextSha256": "732312d9049154c120e9a9c9a0948452d5e47cdedb0f87d9573039c86aecb302"
+      "plaintextSha256": "3a05af5228eafffe6ad7d8223d53e1bfa17f5f05dc12e8c9d845bdb70795eba4",
+      "normalizedPlaintextSha256": "b96729187db37e82aae735309b576a9a154b2371dae426e2a051fe2c5960d64a"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "42-44 Riverglades",
       "identitySha256": "9a960d53d488851edc905a845e066ac2739ee46715831f3ea1be033e1b2d8e6a",
-      "plaintextSha256": "fe9b1a97c2da42cc4499f4db40f275b9c4a47f21e0e01915ebadde933b6ac933",
-      "normalizedPlaintextSha256": "5d01c71bdbaee8369db022ad685895235c90dedcf8bbb107c4640345ca98bb73"
+      "plaintextSha256": "350e86645fc294336a0139c49794d86974ed831f3cb273c0abdf73d2bec04ce8",
+      "normalizedPlaintextSha256": "56d1bd607786b08d83ddbb2e2390c603e421655952bd693b87d362163e095943"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "46-46 Uldaman",
       "identitySha256": "3b184479a6a6cf4518cc8600f6f653def72c5ab0e157205cf7d90f4d77f9cbbc",
-      "plaintextSha256": "e72339c85918fd070a6f6451113c54ac4134d49f20900c7fdcb391f17c731f8c",
-      "normalizedPlaintextSha256": "155d61a2ca8db98c0de71f895a4fb19230871b5caabf79e31809e3a09c079c06"
+      "plaintextSha256": "619d23f8759fab07bc8dc67ebe0de6b79a9cbd953ee09b821ecc5569e9c94492",
+      "normalizedPlaintextSha256": "5b1c27b1834d00b0deeeff999e5e0dcd58a01831847d1ad8575cba3a6be4085d"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "46-48 Feralas/Zul'Farrak",
       "identitySha256": "eaf587569caed043087ebc0777cb708c344070b5a45db61f63764e90c8ab94de",
-      "plaintextSha256": "74a95605a4d4244852173a7982866861a099c661d4d603b8d386823b1bb799b7",
-      "normalizedPlaintextSha256": "adf2916d47380f72d9afdd6ba381cdb9fb594c7453d7c71d7b0ac8c722a2a6ab"
+      "plaintextSha256": "20be436534c605162e4af21400be791900d1a9744b2b9d04e12d011e285f9d30",
+      "normalizedPlaintextSha256": "fe9aaa77d5fc5ecf34f95e63fa8af4ac74559ff3cc4ebb25a546351ee6150e0a"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "48-49 Tanaris/Hinterlands",
       "identitySha256": "552f1209c90c03c315cb0bba476fde0b4801ae23fb0e5d1362e175648a80f9b6",
-      "plaintextSha256": "26b1dd1af1d70490eb0043a9d3e9fe7f121950b31cc2a67d20ea5acde3bf0042",
-      "normalizedPlaintextSha256": "6dbabc76716177c562618aa1b0f87241042dfcf1a382699e4a41c371012d5165"
+      "plaintextSha256": "471131e126b3c828585d969c79d52450ab12749800e09ff984c4d7cb71e7a982",
+      "normalizedPlaintextSha256": "b63c36979685c13306b954438b74236b1cfd09a1fa0ff48013e635d5df8f6312"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "49-51 Tanaris/Un'Goro/Maraudon",
       "identitySha256": "a7f42a6f5ce2a7b5fd71b5d90e23b30e1d4f852b6b2e89e8563a7fcd4e4065cb",
-      "plaintextSha256": "a6b4cd3b1f0df7de1660d8c8ab899dc2d03faf0c81fa2a7bbb6dc218928fbc63",
-      "normalizedPlaintextSha256": "b9f996b018444e2d97e4b9f875e50fa0a62b2b4c8d19a969474344284782ff83"
+      "plaintextSha256": "e181af22f42b7ac2021b25a7279fd931899da2e17871c77647f71797fba487b6",
+      "normalizedPlaintextSha256": "90beda650405b6e7ecea4f1f662855e49d4217bda30d91843a0d7a0cae7cbcb4"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "51-51 Stranglethorn Vale",
       "identitySha256": "3f9a2790780c4aed5a1afe20d6738e70151032aac0ba0512164c193b34156ba2",
-      "plaintextSha256": "3d590785935e6b9e02513240ce2b31b4809b6327d465fd2b9680f5db886767b8",
-      "normalizedPlaintextSha256": "54921a42f5b1428198919982fb0fb05d31582e2639c17f65f993ce788d94ba29"
+      "plaintextSha256": "d46bca2a80be86b695ceb21bf7dff62eaf12ae24d8aa5d9439c8b2cdcf57cc67",
+      "normalizedPlaintextSha256": "dc9840d214e94ae8d1988c46ead4562fe28e9fbe6250d6bcb374003f792af0a9"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "51-52 Searing Gorge",
       "identitySha256": "f93c07265c11ee5f51b5c57af16d647fbde8fe9fe627c186545d66746d13dcf0",
-      "plaintextSha256": "9106c5787427aa6dd90a9063f4aa3d0677e87c7e09687d0377ea70d1ecf7acaf",
-      "normalizedPlaintextSha256": "a1646a43c89cb424c04077bf6dc1d32e380d48d914def53e96ca01ab3407e4d1"
+      "plaintextSha256": "270e2cd6e4e1c65df2f5b0f624e3eac2c93edb824b9cdc83fcc9c764a1c7962b",
+      "normalizedPlaintextSha256": "96cc87e237e1786774d4450e5c8933c9287805c85f641c6f805c5fbef9bb86c1"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "51-51 Blasted Lands",
       "identitySha256": "319bcb175a9e41fe324a4f6488662889500037b060856d03cecbf1eaaaa578b8",
-      "plaintextSha256": "9a2a9900384553027c8f66149536d1cc79a77bf3dfc7362df7b5b10594c59889",
-      "normalizedPlaintextSha256": "55bc520b93e6ca8f027f2249f60b0b498617b9114e12b4b39ae659fa28fd6ec7"
+      "plaintextSha256": "b44aaa716d4a1bbd098ee04e7f2697632be0f723048eecc2b8136e03fbe04163",
+      "normalizedPlaintextSha256": "673d5f0917cbf0e5f60c2e43975cc3f13d1115e25c8088b52f5a3ae27427f994"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "52-52 Western Plaguelands",
       "identitySha256": "d2c3ff535c2e8060d61f0f7435498c7310b32b7d35b7d946981097be3f7148da",
-      "plaintextSha256": "d5fc8be5a24a2d66bab2c71a442c88ef93905e98581426330e4971c225edce2c",
-      "normalizedPlaintextSha256": "a4549f37ad83ef6172959422262d88b29d4fed54706e317ce1461adab924fcf3"
+      "plaintextSha256": "d7b696d06a08504001656b1324f37bb74c668ed89a860be8dbd77926bbbee56f",
+      "normalizedPlaintextSha256": "5956fc6912bed7bce8a9330923a437c69b3ea2047460457aa901a9966218e143"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "52-53 Felwood",
       "identitySha256": "9893f01cfe900637c0389492169cb27fa6a0a1ad206362feef1a997ff93830b6",
-      "plaintextSha256": "49fbb0f4e6e8a92c7fc581ac970b89aeca20114e16da00e32736d528b4a0bdca",
-      "normalizedPlaintextSha256": "e8e600931c9c5fe693dee65e1f1296f2b343966d6da4fcfb2be101623e1b1ed2"
+      "plaintextSha256": "9fb8f1265341439efb4818d720d2c020b23669a3a7fd77984427359ee3393473",
+      "normalizedPlaintextSha256": "89d3f3a42080736f9105c9000bb962fcac7b7a1962b84d1ba5205efd138db4fa"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "52-53 Feralas",
       "identitySha256": "802de4c66f126f623920e30448a06f6b3464dccd1a39a2aabbc000e0411e5362",
-      "plaintextSha256": "ab417036802d6bc41add59d12fc8d6adcd12185e26bcd4afc22056b0d2a025f8",
-      "normalizedPlaintextSha256": "bf727ad7d3ae2506f5bce21aed571db27b5abd5ea14154df56cac563d016a732"
+      "plaintextSha256": "385d188344c27e525aa2272114f39d235547ef386a1dbcda374d918d3f2a8cbf",
+      "normalizedPlaintextSha256": "0e1d22217d7d68e50f01707a6964a6f09f71a55b5b3fd2ba5a86771117d04480"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "53-54 Azshara/Alcaz Prison",
       "identitySha256": "bddbfea4f854e959cddd45468529593437e17d5e04318b0a24be9eba16e85d51",
-      "plaintextSha256": "d9f1b2186cc6805f97533677301ce8a704d20fb61a8ed52e9710f0b72a86b0e2",
-      "normalizedPlaintextSha256": "85ea1c60fc37cf06a5f9562b28eb7d126e8925f06bd0ce57824a96412a84dc6c"
+      "plaintextSha256": "47c60ecaeb04e6647481aa30afb21e89611c08e5093ba1ed8f31f09e57615d16",
+      "normalizedPlaintextSha256": "e4b22673db7fa344589646baac51e4eed378e0cf84ce0c1587e6f0785787f9ef"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "54-55 Un'Goro Crater",
       "identitySha256": "38b7b418daf17011b42a0ce766be4398e7b16c28c426992ec5954582f687c5a7",
-      "plaintextSha256": "17d3250a5939b054060456139608792383abfa9f9413aa4d0f93a9fdb408486c",
-      "normalizedPlaintextSha256": "16253d7e533703d30b76774a41cbdc442ee3a142a293bed765c1e82671d227c3"
+      "plaintextSha256": "c26b68945188cd866ea0bfd379efd425ca13e240c939bbc89d77bffad5055ae4",
+      "normalizedPlaintextSha256": "9233ef6777c79ad4c73d08d0ef5375f3547101fd513023be96ccb209671f5672"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "55-56 Felwood/Winterspring",
       "identitySha256": "37bdf11dd44003903d2fb3aac7f6a1598325720d905c8d835cf921b7cf7a9d39",
-      "plaintextSha256": "35739615858e90716c953821a6a36a018f7ff71b96b649a5f061adb1873d1636",
-      "normalizedPlaintextSha256": "b4bdeb367d5bdb53f46f0b549a36f872603b4ce5c02e5eb8a759e61cf08be44c"
+      "plaintextSha256": "191edbec98f8b33c953bda45da4da5b004df4149efda8925916298377a128c63",
+      "normalizedPlaintextSha256": "6ca4d32283563e95bfbd2fa7411a3e005238c31f734decd541fe2e752c1bbc3b"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "55-56 Winterspring",
       "identitySha256": "619e8b6b2f362549af5b6b305e43b992a53c9cfea47896b3fa5cfb54ae580e2d",
-      "plaintextSha256": "ac7777e9fcd969594263b5e1496f9bb2e9613c5049d3a34483c7ea694f7597e9",
-      "normalizedPlaintextSha256": "a4730a9da8e3498bafedb422d8183f2e955f68e26ea432b3fab119b190d08f8b"
+      "plaintextSha256": "364340e8c66a8d5a0e83c7af09567a6ab7337d7b302333cda95f7a9d64246bf2",
+      "normalizedPlaintextSha256": "33624b456412a17ac11956568d4c25105f00ec330198690b422c781df3f11d92"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "56-57 Burning Steppes/Blackrock Depths",
       "identitySha256": "0919b315c14e97da21ac134984b22dda7f76e96ad18f8f7b54b0b06377b171fa",
-      "plaintextSha256": "ae0942bbd67515a7a99d5f23de7e5d52b98fc008d16ee415dbdf09254edfdbad",
-      "normalizedPlaintextSha256": "82d5f5f24d09fa082407720d52f30c1c7879056f1a02a91bd6e3ea63abf3a9d6"
+      "plaintextSha256": "419d1ac3ea917667d333e423676ae0e9d6214d808c6925bbf1f04c2169318209",
+      "normalizedPlaintextSha256": "e8de7b2c0f1d4252455f5b692962e7dba3b4e37fc3048b27c0fe80d91dce7990"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "57-58 Western Plaguelands",
       "identitySha256": "1faf94cf0823c17a222563551586eb13e3ec1c1716d1bf74d7c6f1f3b68d5316",
-      "plaintextSha256": "6b6276d5d701c06af8678c48385e3d51e6cf871fd83515d2796d7c1c268f4b52",
-      "normalizedPlaintextSha256": "e934930f223b7c85ae308d1aebc789909926602bd9d84c0e4553b23739414928"
+      "plaintextSha256": "10f057010bdf6d19ad61398ba9a67dc631c1a1381394f7422ff374c92b6c1f45",
+      "normalizedPlaintextSha256": "d6264a1db289210906d860aa7471dfa954281935a93b62ad9cb0b3c256d06caa"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "57-59 Western/Eastern Plaguelands",
       "identitySha256": "f6ee47c734719f1eb399ace12c5e6995f9ec8abd270c0093d9322c2434a25357",
-      "plaintextSha256": "88256cc192c5b03783abb2eae06dda88aeab5169f7b42e4c9695dc00c67139a7",
-      "normalizedPlaintextSha256": "567cad42827d9bef0ca10d681330d1e624a7c085b117ea7996d2f8bc2b0e94e9"
+      "plaintextSha256": "03ce70d7a3a33e5882f2ab5b77fc0b9be9316b12ee23ebf02b826f7fe9b52ec4",
+      "normalizedPlaintextSha256": "fa4f0d51e58aeecb78c8fb179f4d1c3416c8b225c4ebe761ab0663b674459a43"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "59-59 Winterspring/Silithus part 1",
       "identitySha256": "129fde3ad55f50b8813b85e4afff7f6d8d6cf16c349cc8f27053a3f379f4e1de",
-      "plaintextSha256": "4fb25cf14b249b6b51001a39f2ab5a3b42a491063b2bb54e273dfcd12d09b335",
-      "normalizedPlaintextSha256": "28a18a976724a8bad598e827f94965f217c08fee13259245546b298be5e41f54"
+      "plaintextSha256": "500203b4d51628990ed7fad9aae09b83bd26b3865f0e71d703643e46aa09aff6",
+      "normalizedPlaintextSha256": "e8b473a4d790c93b16f08fe58493633d961596f9a7fefea8b3751ba5660363e5"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (A)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "59-60 Winterspring/Silithus part 2",
       "identitySha256": "dc25c9b0dd2852a6713a826856c5c31d8ad3d0d242059d4b33b6c67c6bb4e28e",
-      "plaintextSha256": "0fcb114ff69fecb5d41ad6c313c8ef23d57a001c5e3e09b60651ed3ab9045de9",
-      "normalizedPlaintextSha256": "a05b47fc40bc2002b3629fbe30bab52d90ae0563905279ac1e0881d3cd9667f1"
+      "plaintextSha256": "ed74e3352ff6954105d233e790598110331ca3fadde35a03de49fe44b238b6f7",
+      "normalizedPlaintextSha256": "5ab2e22f700903dff37434736faac1dd21c8e782b771f29894e1a2900995f775"
     },
     {
       "group": "RestedXP Riverglades (A)",
       "subgroup": "",
       "name": "38-40 Riverglades I (Standalone Dungeon)",
       "identitySha256": "27c3a89bbf93b5f879c823c3bd2c11fce18c5df65ff1e73a263334570752e638",
-      "plaintextSha256": "dad2c20c970a252d552c6108eb2341f7c6518c5fcc34bad596d3aa1f6f8402b5",
-      "normalizedPlaintextSha256": "b57745e76124dbd925b14a982ae67a1b05b6c64451391ab7f91c799c1e17bffe"
+      "plaintextSha256": "95806b1b7ad3339ec5d35eb0e2ff75ba29f7b110b3d5ef89994119a56df4f0f8",
+      "normalizedPlaintextSha256": "3c5e6cc2d72224179b515c873c3cd34028af245aeeab8f8d8b99b2f23a46c4b2"
     },
     {
       "group": "RestedXP Riverglades (A)",
       "subgroup": "",
       "name": "44-45 Riverglades II (Standalone Dungeon)",
       "identitySha256": "e35fe1eb728be5c4f462eecb58be49faaa7a132516f731769c1df65639e1d3e0",
-      "plaintextSha256": "12046ca15cb172d7d69ee811e84537ecc997b009e650639a3d2de56cba3bdf86",
-      "normalizedPlaintextSha256": "d5efcf147af4b9713d4a0ab7b52737beec591858673a2ede758a575d1dfc2701"
+      "plaintextSha256": "13afa4651cca7a9d2a3e0294c7e0a7f9ddd16c6687673919a778e06957780388",
+      "normalizedPlaintextSha256": "b3eff88668defa0eeace1a04af7c6d4c6763ea6d1d37a8e2f7a2a5bb95c629c1"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "57-59 Mount Hyjal",
       "identitySha256": "46c8e5d5a54c0876b36ea416a09f5abc415f49d5f58e1ee4d453eeae199cb6b8",
-      "plaintextSha256": "a76af1d11832e314a0359bf5c19d54fe16aae0b1790d476781ed3ebdf8a7ad7f",
-      "normalizedPlaintextSha256": "6e0d1ff8ffa17dfea84768b7655216ab1cbd41cb028129c9652ded1c39f2a746"
+      "plaintextSha256": "2a525928a9e5e0c266cc73ddf45498d374566d798d8c98c0b6484a43a3ef1612",
+      "normalizedPlaintextSha256": "cdb5e7b6e5e373603214ba38db23ba83fad96777f665b84eb355aed0a0b41ad2"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 22-30",
       "name": "22-24 Hillsbrad",
       "identitySha256": "63010360c3924a681911f25a349df21b945279716a2443e03467ce87dd9cff62",
-      "plaintextSha256": "62cbdc3c83898e041b232b5d89f3456c7d71c409eaaee66be9bfe15713caa0c8",
-      "normalizedPlaintextSha256": "4fd0f3f65471b156fc83d1bcd7edf241a50e1aca58bfb55ca42c4b68c24ab5e7"
+      "plaintextSha256": "49cce47cbddb8a11a3faf99e41317a6638503d621645cfac0f4eba69c9b886d2",
+      "normalizedPlaintextSha256": "ae16efe8a0e51dc7a3162b599195cdf411d3827623a7165864ff8a4830f6ac8e"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 22-30",
       "name": "24-26 Southern Barrens/Stonetalon",
       "identitySha256": "e31dc2e8f703ffb033c3cb52a9b53d6135ede18bc0a1f72d9bfaf7c305eb8cd2",
-      "plaintextSha256": "c8457055f93553e2b93b00c6507dc0e0ff9f21c97dfd6698420bd0b36a96c6b7",
-      "normalizedPlaintextSha256": "41e6d147375feff433967cd8e43f872a10c8f4b7ae90207f1742d21726644363"
+      "plaintextSha256": "92f519469189c27b1245a09225faa0b6a7f45d60a8516fc57853b62729ce69aa",
+      "normalizedPlaintextSha256": "f379191c1cb2decc2c7b719398357bb7d32fc473ab47aa0d7578915a95c746ee"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 22-30",
       "name": "26-28 Ashenvale",
       "identitySha256": "cc9c82a3502d9f0617270051dbfdd3bedd3eed91b87c434f933b2fc4f542a8eb",
-      "plaintextSha256": "f6922741b47df1036114670a44330d96cdf3277ba56e2caa9f4fded31c1e3eea",
-      "normalizedPlaintextSha256": "ed9f0baa31169f156b9625ef5aea16d0b26f22814d3ddbe6309d2e1e822fdbef"
+      "plaintextSha256": "e994f19c3335f555a394ace7ac1de5b0cd569eb3ecf1fa0a79ab8ce721313a6b",
+      "normalizedPlaintextSha256": "31c610223d6db9b2654ad4f0c6675a5ecb4e159b294709b1279e4353519a966d"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 22-30",
       "name": "28-30 Thousand Needles",
       "identitySha256": "73e77eb9100d93027c5a49b53950e3822711493a98de328a9e811fea80902c31",
-      "plaintextSha256": "ebc0aafcd1ad8a02b865693c408ea43f986c18cdd4948ab0b1ab81c254ef24d3",
-      "normalizedPlaintextSha256": "4c676393308dd7629b65ef985530d79ffce0a370a9ca124c49c21fb6dbee3097"
+      "plaintextSha256": "ad760445d970e0284ae94d1c93925c81aeee409ebfe1792e81e0deb83c6cf3a8",
+      "normalizedPlaintextSha256": "375c190c651c88181fbe1eb97f67640ec53d7269dcdc94ca59df39516b3a71d2"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "30-33 Hillsbrad/Arathi",
       "identitySha256": "15ad2a01ec4b0db370ad196104106911451758ea5379dde6284615b4e2106cce",
-      "plaintextSha256": "200d96851d28271cb871e5c76c26a3705e1dd5f336248bec9344222708a1bb80",
-      "normalizedPlaintextSha256": "64a451fea3cbb820ea99ac99cc63acd62bd9397f67d4c22618110beabbed97ce"
+      "plaintextSha256": "a776bb4a8902b7b7c0c2de564ab7fd487aaaef0a3eac5d1254bd1ec2c35c6e58",
+      "normalizedPlaintextSha256": "9917ac03cde097c0e29d697f2dda3d4731d1f3ad5c2dce0dc90f49655b2f7d29"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "33-34 Shimmering Flats",
       "identitySha256": "8af3d5fe257be6f1be4927db4321ff85ae2b54484b8b9aa56fb3d5f738b3a201",
-      "plaintextSha256": "139da96342a546e375f597a4db4b3f1c1a8a601554b72f20f6445a7a36c66f94",
-      "normalizedPlaintextSha256": "e944b836c564c8e087d1eacb68bb5db5c198e64bb9a7631ad2a13ae0b5649605"
+      "plaintextSha256": "4d9a348b0dbe6c0a4d163195fd87bc659615fd73805f4119018c027cc424021e",
+      "normalizedPlaintextSha256": "a46104e44a3d8e0b3dc56111835a202fbd278add42fd48171ce5cde491771d43"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "34-35 Desolace",
       "identitySha256": "cb44728e31b2c853e97925c943c5eb1eb5bf0179141489ce85754a4f51b0fb5a",
-      "plaintextSha256": "9fe8acbaa1f2492ca54dd1fee4155124a97b7b9cae3540a9cf66a8c7331f988d",
-      "normalizedPlaintextSha256": "982c5ae9dfecf001ac480d58d6a6b60c8fdc275eea39f5032a7c1a962d15037d"
+      "plaintextSha256": "7244e008310ed2dc45ff0cdb55b24e8f11c9caa825c2cc71bae74c0176f9b1ba",
+      "normalizedPlaintextSha256": "c7cd805babbed26ba8f1321cb4a8dae97e2bebb2f53647a7abcff4b66e45a087"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "35-37 Northern Stranglethorn",
       "identitySha256": "e51d30ed02b42ebbd64592d62fc5985828bd47d60b98d11f58f2af1738dbcd83",
-      "plaintextSha256": "7ce2f68700d51b7bff0e962732e59c75bdf3c6973a136c747bf7b9652831b36c",
-      "normalizedPlaintextSha256": "2f820b5ba3c5d4660a8514177de83ae7659bf8367c9010be0d5ac43beb174ae2"
+      "plaintextSha256": "8c3dbac2dbf9f5e1bea702186a8c19903b8cf28778411518e184a00e291aa7ab",
+      "normalizedPlaintextSha256": "3b8aebc9551b9755bc002eb6ae04df43c67814b43dd1d60ad446bc83b46c8805"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "37-380_38-38 Swamp of Sorrows",
       "identitySha256": "43d077860ead016cd9fa47b66d27ad6d9fc1a9f98dad0d5561c012be16dbc5ea",
-      "plaintextSha256": "eb6d475f01bf4523b3525eac4ad0f549b43f51eee5f4806d77e1d8c27e84b804",
-      "normalizedPlaintextSha256": "c9b7b5133d3cdd8ac2ac7d8a65ff3303d635a8907c0d836cdaa7ca5b5d85add3"
+      "plaintextSha256": "27b42e4ff6d745140919932ccaa551b78102052c6725ee3e1bfed32610ce768b",
+      "normalizedPlaintextSha256": "382fef90b7194878e88698c24a869a59ceda708f470e058056f7240a90a4f346"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "38-38 Dustwallow Marsh",
       "identitySha256": "56b1a506a9ee2000216d240a31bdb959369fb01ec530e0dd16e9c3624ff37972",
-      "plaintextSha256": "8a7c056a2d4fee82b2fa621dc01241b8c7edf6ce0eae290e8163f6b77374e6d3",
-      "normalizedPlaintextSha256": "bf04c01bb4bd14ab5e2e54e21b0c1ddd4e8c09a1b528695ef1a7f1b76026241f"
+      "plaintextSha256": "098cfa863e781b7e2258132e33eaee31a026d8a674827ebba46cbfa53c82c13f",
+      "normalizedPlaintextSha256": "b7fd05995a677a911f67a43ca61f285f6f8c0684e87def5b71c67d53032a0e59"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "38-39 Alterac/Arathi",
       "identitySha256": "bdd81751506fb0b6a9fa5fb940934dec12fa74934d3a54699fd5555a4041a801",
-      "plaintextSha256": "e2c4120afff046906b42fe132ce3670b44f13429a6eef638259ff94f367a7895",
-      "normalizedPlaintextSha256": "eb24f2afc488bc1013e795c37b44f881db2fae9fc081a5dfbdce7cbf16b7a8d6"
+      "plaintextSha256": "e1660f7b0d7e2aa8b46925321bf1690b0db39ae85df4292fbfa6fbf822876a6d",
+      "normalizedPlaintextSha256": "f54b5984bc6df60635f7a4d8b7473e59bdfa97c379f82c14f3a2d1566170a369"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 30-40",
       "name": "39-40 Badlands",
       "identitySha256": "8a88ccc36cd674057664af661a67a556036e8f9b7fb1aa8ceb9019ce620bcc87",
-      "plaintextSha256": "976e6882327782991be42cb88b4d70a443068df299673c1590df9f2b6ac96c0e",
-      "normalizedPlaintextSha256": "7f02937f7c3e6b4059ba13a990eec8a803f9cff4f48f9612eba9890c27e8b4ba"
+      "plaintextSha256": "031311927454e2c2a9ded3c4b691226731e5940378f046961f87bf549a19b9d1",
+      "normalizedPlaintextSha256": "22df5ce242a84b8818ff346451b4f17d9b094ecbdfe6b55b4d5aa71815de6f26"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "40-42 Riverglades I",
       "identitySha256": "9c3c6804d8736467094b489aa2c419fedc1904c4838ae55857265a29db7c1913",
-      "plaintextSha256": "33d1a076bad2ea0ad7927f602f5439ed71c53c350dd9c6a7c934e8e13622a031",
-      "normalizedPlaintextSha256": "32c4bdea275be65cc1220635815d3980f67c713ba9b2160fbfaccc59e9749775"
+      "plaintextSha256": "dbbf2d80aa93041382b4a1f565f769834ae62b3e90b0f8f7dc4dd395c3af3649",
+      "normalizedPlaintextSha256": "13336b01a7eea5f277f544caee78bb82741ab95d4de54c06402e174473c16138"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "42-42 Stranglethorn Vale",
       "identitySha256": "21633af448d6c96a4f77a597de3ec9445f2c7f18d1ef939dfe3fbc5d0fe16481",
-      "plaintextSha256": "4430c88f8318d100305d28565adef62f05c8b6e1a73bd4be70cdf471094d2413",
-      "normalizedPlaintextSha256": "ded0394b596d0502abb279188ea6baaf31e25f63e91d981cb574136364422ed1"
+      "plaintextSha256": "9b2589ee50484fcc66c4fbe39525b2effdcee01fb14f7fdfbe52727bc755a1a3",
+      "normalizedPlaintextSha256": "d7b39f1da54fb244e90d2de7b1bbba31bcce0f4092e6970959e8c61a392c8150"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "42-43 Tanaris/Dustwallow",
       "identitySha256": "08297f92db368f6d683fe4572f346c4e20d367b16b20c3a693a9b6e3e42ec46c",
-      "plaintextSha256": "94c05b5b9dd9d05a8dcccb9d3258a7f0189954097a799475797c60e093a3d08c",
-      "normalizedPlaintextSha256": "17c69b941f8fec9d9294fd6400e29c4f29ca469b3797f5534ee2dbd5380835ca"
+      "plaintextSha256": "fc3ed04172667dd9a5ac6b760af011f916920a4b5d68114fc35169fa18b0b5d1",
+      "normalizedPlaintextSha256": "54a4c6916a695deefde76531e795ce905a594a7ea016f6c61358b7dd59d8eb18"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "43-44 Riverglades II",
       "identitySha256": "c1e6a110fba830ee9a39ebcdc41d7dda98cf89a11f171493c46b0ef3deaa9bea",
-      "plaintextSha256": "36565d380300d41fc16bc4d31aaeb917879140090785ef30f4d2e7e6b1f65bcc",
-      "normalizedPlaintextSha256": "8da54dd0e24b0dfb1aaaf9aa97d41291d9c6b1dc247433c1dd9591efe07a9eec"
+      "plaintextSha256": "2de6eb00a2abaf154d55b9e101446b827a5d41e8f8f68a5c3de4deb59fd66914",
+      "normalizedPlaintextSha256": "f45aaed744a32e908d8dee05f19756fcd48eb4400fe7bd4b6e9b799e0a7ea54b"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "44-45 Feralas",
       "identitySha256": "52a459c4c31089ad8e38540e07315c4fc4de5c4b6c4d765cb1c92a6a969953ce",
-      "plaintextSha256": "10590a217662afa0ab71313369fb53d3c6c08d92e13d77f18087508c6b66fad7",
-      "normalizedPlaintextSha256": "d7ccb813017b80b9f8a19d1255e2bba61403f26de39121032fd526f1bd5722a1"
+      "plaintextSha256": "b58f774e98832b7384ead22dfd9e0d61e64ce12930add98b6be2bb0166d4ebec",
+      "normalizedPlaintextSha256": "6f5ed7ed2110cc6d7716368b56efd1a86d490abe58120986f0a52fa14d090bae"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "45-46 Southern Stranglethorn",
       "identitySha256": "3db16083aad614e7e63180d92db04cd6c9c4e7c90a026b3dbe2a207b4cf9baff",
-      "plaintextSha256": "7e71d222f5126c2809134ad80be38f900b24f9e51e7cf211cec5b115f9d565f8",
-      "normalizedPlaintextSha256": "4091c8139db43eafbd5f483577b84cfd3d5eacea45ad25f40aa0031495b045ec"
+      "plaintextSha256": "41699fb2679731b5e8b620f328a298b93eef060ecf1ae1a9b26e29fca7aed387",
+      "normalizedPlaintextSha256": "32a395509c69dd5f54e9bbb27ba4a788a75e601912305ac5645a6c62e4cb8dc3"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "46-48 Tanaris",
       "identitySha256": "64f88302dedacc673ad91f883864278782ee70ec1c4354a1834764af7b7d9e7f",
-      "plaintextSha256": "d7caaf6f36441856037eb2f04a0f5fa63262e44dc7d4e295d0e2ef3cf12202ee",
-      "normalizedPlaintextSha256": "066edc93b06ac94e563d5da4728b7fe6b648bf41fd93b37ba28e9c06f149d96e"
+      "plaintextSha256": "57c8a2b16fad09b8b93bcd2761523b21fd0c350c2fd755494f6c5ff68551ec93",
+      "normalizedPlaintextSha256": "fb6e3a696595391c2e138f035bf0d5f962fd8329543861e36f739f22fc4b3c26"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "48-49 The Hinterlands",
       "identitySha256": "ad911468fa4821a0706af44d9fadaf011993daf6e3fc538fe27231a676297956",
-      "plaintextSha256": "48b6d134f0d2651752d68eceb8402ad25d0484f8e5bc78ac780363e6a2e9e21a",
-      "normalizedPlaintextSha256": "0ab9652c6bf6c60a9c4eb4c2f1f083c690330a2a1431252eddfb58fe3fcd1a02"
+      "plaintextSha256": "df625fd054a62258fd0e399dca7d8658edfd164d7415722ecad77a416fb38600",
+      "normalizedPlaintextSha256": "96724b4207a92fb8753f407d4ff0808194681bc8735513c88d46afba461ade5a"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 40-50",
       "name": "49-50 Feralas/Un'goro",
       "identitySha256": "8dc2b5a87894834e3b7b0e9ac92a9c9dd8cfae3e05da5346d38e977dc604ba0f",
-      "plaintextSha256": "dfabbc05d1a54f3399394ce4d2624da33e99bf4becbc4833aa1ec5e31211b732",
-      "normalizedPlaintextSha256": "275899fd4fea42c1817877484879ea772e153f6f699f11bcb76852bba383598d"
+      "plaintextSha256": "a93f71480dca3c30657dd7d2048810875a0cf4dc11c30a54f393d7e82461f7b6",
+      "normalizedPlaintextSha256": "5dea57d25d5ef07ee44463dc10c04b679bf0aef8e40f01cbfb5f42547865b681"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "50-51 Stranglethorn/Blasted Lands",
       "identitySha256": "65215c3735d4a56a726e1025bd4a6ddcc0dc562a23ef692da67586cb32b62998",
-      "plaintextSha256": "7377a500f08c55d0a1cf7b9599d668d3f4182ff5fb197a566955e1b3af4d6268",
-      "normalizedPlaintextSha256": "2c62c18980588d1cf6d1da5e1b8b69fec0f13837e3b0a1f300251eb88f46fbf1"
+      "plaintextSha256": "331e4212efac9ab446d215ec4078141573e9ca06606d4538c54b500b81334e96",
+      "normalizedPlaintextSha256": "538061648626f1eb07d0869910db76f60a5cc4499d348e16e295d97fdc8da4ab"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "51-52 Searing Gorge/Burning Steppes",
       "identitySha256": "0f2108b968f94b58f61c17b94533bc1617497d4c440d7dbd4cd0cdaf6b02fc11",
-      "plaintextSha256": "f77304ef2f62e1837659a40c65ab5f863af635a5b669869fac9ab751a54a35c0",
-      "normalizedPlaintextSha256": "b9782669c0de9e43e31a05ad38bbc3f0e85cc13281bd47f9a2a3059f94f4898e"
+      "plaintextSha256": "64de678332ce070013fc82fd3ea39f3a386dd4a74770d0247a7b21433fdc31fa",
+      "normalizedPlaintextSha256": "7ddb8290506bf7a7c39054b15f247805d35de6291c8cef9426d50b74ca4e69ba"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "52-53 Azshara",
       "identitySha256": "28b32f8517389f45a5c452af9ca3e1526f392bbafa1be64e8cd05b5c69fcd1be",
-      "plaintextSha256": "266e4b4636bf809dcb3ce961b10ea8fcd2b2f758e518e0918091860867f5c89c",
-      "normalizedPlaintextSha256": "c4b9f1cef71dcd752a55fe62e1ff468d67c1e128a9d7f4f76afb86c207661f0a"
+      "plaintextSha256": "a6710b30c971e17d243636778bb439b15819dba5c9574faa23cbec98e20bb984",
+      "normalizedPlaintextSha256": "f185d47ea7aec2a0768c72eb19d75a8de528c9b59e75d9b093f7e5704c67893a"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "53-54 Felwood",
       "identitySha256": "d14d681a1c15d4430a61a1359df53ee69cb4f1474957a5086bbc9cd3dbc5e1e9",
-      "plaintextSha256": "f1c84b43fe96de63282f7fa5dff4f56d76af5ae99952559102718e220e012638",
-      "normalizedPlaintextSha256": "fd70d14979fc2a1f29caaa2b1cd01cfd70b2ca7b8003543b64020ed55d120bc0"
+      "plaintextSha256": "4a6a3d44e74dbd2486b6787500750ba6bc9b7575ed62cd365aeb44315b59c627",
+      "normalizedPlaintextSha256": "77b86180a367b7f9f6e0a49c6034e963059ed9f129385cfa4cd6a9cd223fc71d"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "54-55 Un'Goro Crater",
       "identitySha256": "fbffb53635d53741b21ae884c2f2c6e53c4effb0818a4f26a9ee65221985a969",
-      "plaintextSha256": "1f99645d610fd0b6b68fac9952e7282ce5f08adc5df2d8c8b8cb14b417e5f673",
-      "normalizedPlaintextSha256": "01250d43680ac768142bb29f67ed4c8fe7b5ad4fdcb3d99be273fccefe7ef79b"
+      "plaintextSha256": "79370c5b49368c5341f437f19bf61cc70c1432996a8e46e8ab5ad6ae89ba1155",
+      "normalizedPlaintextSha256": "9e96131208032f53a22018f838d1df9dd806ac14435f4c20581df20b812f4008"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "55-56 Felwood/Winterspring",
       "identitySha256": "ed40fafc135a14cae7b8df0a4f1bbba3be8997ce5f4a84142a5e72467aa923a7",
-      "plaintextSha256": "fc57b9b7906e338bf12f70ec1199648c29d9c2c8479819fb313af7ec8c647ea6",
-      "normalizedPlaintextSha256": "be0a2469cd0e6d700f6a06b2b4ecf21f258ec69cfdbe0a8bbca6d9e2215d15a5"
+      "plaintextSha256": "713f7957cedf42e55e014c11d552ebdc9db8e0c57fddceb8f2ca8967c7175177",
+      "normalizedPlaintextSha256": "774ff4d8b2e8128fc0e1c49cb63f57147adb8358d42df4bbb36e53a248bbe2a1"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "56-57 Western PL",
       "identitySha256": "f342375339000dd803e5789d6b0e5f54a726640ae4c765748901f6c845917b6d",
-      "plaintextSha256": "428b2302f0688c397b23d20fb1073d227921f47bdcb17b080970334a179c8d20",
-      "normalizedPlaintextSha256": "29075d05d62c8016b4adaca6262e4db2782b3629e02198ca29dc104196f469f2"
+      "plaintextSha256": "a4e8a4c6f04c08bbe57f9948b051b65118cf558a83c095e74e45da43efbf43ef",
+      "normalizedPlaintextSha256": "d28b84ef70445b71d0ccb8b84de8af27b9a6459ee8da5b4d645d760a454721ee"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "59-59 Winterspring/Silithus I",
       "identitySha256": "59108d4c598373035eaf6594a1a174640a805940ac0e2b5637e1dc7cbc8863c9",
-      "plaintextSha256": "6f33cc961f7588cc57935fb3297be33aeb8bbaccd76bb55638e3cf3b76a46bdb",
-      "normalizedPlaintextSha256": "f1e58b5a8535a3346255c42da31d520497530fed1d9ea7a92c28bd08a8135c63"
+      "plaintextSha256": "e5654ac4bbf22ed795cd87479a662f42d2dfb76bac546525415ec79e00d3ef78",
+      "normalizedPlaintextSha256": "1c9ff43a47eaec173a59a266ed492c4f87faa9aad12a5eee36ff6bc9bd3237c5"
     },
     {
       "group": "RestedXP Forever Guide (H)",
       "subgroup": "Speedrun Guide 50-60",
       "name": "59-60 Winterspring/Silithus II",
       "identitySha256": "b3179e10383fba830e5fd85d24547816bd5169a6f1f25b8ddd70df79b4e240b2",
-      "plaintextSha256": "81cb68e01b4fc8a1ae77d709aeb46ace8fd5b24cfaecc9078def8a7c84ceea24",
-      "normalizedPlaintextSha256": "cfcded212b6a1eacdd19a14814a1f348eca5bcd8cace214bc0c54fdb12cc8dd9"
+      "plaintextSha256": "2c59b2b93ef8cf664734de09a50563fc491864b6ac950427a415fd70b01119cb",
+      "normalizedPlaintextSha256": "8fad451fe6e4032ce8b7e8a56f4a6f68a100566ca258e070c701ea9fbe9ae61a"
     },
     {
       "group": "RestedXP Riverglades (H)",
       "subgroup": "",
       "name": "40-42 Riverglades I",
       "identitySha256": "08eaffc2ce59ef746114d9a38359c210efe718854ab4084f9ef15e322e084113",
-      "plaintextSha256": "94a1ee507d0ab1bceac620ea43db47a981c624db4bb7f8c692a85fa701035349",
-      "normalizedPlaintextSha256": "67c51c910d77d2789feb78d19c778c0e3caa9adfff5349259e238ca0fdebb417"
+      "plaintextSha256": "ac36792bf78991aef6b64db52457543c426b18cccaab6832e87ca6d42957057a",
+      "normalizedPlaintextSha256": "d0f0ac8c7c62ffcb279427f4c1168b53230a1ba226e47879b3dfb1167c8620f7"
     },
     {
       "group": "RestedXP Riverglades (H)",
       "subgroup": "",
       "name": "43-44 Riverglades II",
       "identitySha256": "5608b0841727dc4268b57fd1666b27d89d174d4630fef696f048743d105915e6",
-      "plaintextSha256": "038650d672c23ae7099ace894a114e7e02390d130d8e903b702772c56c7e439f",
-      "normalizedPlaintextSha256": "af525ed326b6ee364a4b0e9b37d3c2df4240d7e8e4336c4d7c732b20f960089b"
+      "plaintextSha256": "66b40da93d6bf4e4c914a5e8030579937623ad4aca55eabf023bea392c0434e2",
+      "normalizedPlaintextSha256": "abe074e278ced73d2df20b5dd5ca9e20d787b99856232fb7e7e5bb1369ed3808"
     },
     {
       "group": "RestedXP Horde Mage AoE",
       "subgroup": "",
       "name": "21-30 Silverpine/Hillsbrad AoE",
       "identitySha256": "a257eb800c849aa935f2bebc8c6165f7f6ae8c5fbf5df96d0ecb18f69f37c4bf",
-      "plaintextSha256": "76b5dfebb48c2063c68f2cecd38ab76dc2cd9e564886f6c04731314c5e1f46d4",
-      "normalizedPlaintextSha256": "8afe0328844b67b37f59200f7b7ea515d50dcc2ebd34430e9dd976b70b8befaa"
+      "plaintextSha256": "f61838d29debafe1376be1a812bac4140ba1f79c49f102bbd7723c100cbd7dca",
+      "normalizedPlaintextSha256": "a2cad41f794e65d766eca062680c23adfe8ba6a0249942bddcd45cebee3776a6"
     },
     {
       "group": "RestedXP Horde Mage AoE",
       "subgroup": "",
       "name": "30-36 Arathi/Alterac AoE",
       "identitySha256": "60ade100df21156e2d0f7e23e32a44d4c0be597f3ae58fccdb90577bb11c2636",
-      "plaintextSha256": "e03312909a4857c8f14dfa6b793305e86c17b3b602d1e540d9433c32e0f6f1e6",
-      "normalizedPlaintextSha256": "ddb8dbdc7471da5bfd6a81e5e512382d5c09711acaf05ebc108cb8967dcfe2ed"
+      "plaintextSha256": "86f9f0513b6d0bbb76451a8602b4c9fb5839b24daa529702fd9e688e890e00da",
+      "normalizedPlaintextSha256": "2735e830fb6a26e7d11b5b9cac2b3b39c9697103393b34dde785ffc463771485"
     },
     {
       "group": "RestedXP Horde Mage AoE",
       "subgroup": "",
       "name": "36-60 Mage AoE",
       "identitySha256": "ee0ee5eb0dfa1869598901e0b1f7ac7b8ee08c1264aae0eb6b3d0349e33fbb9b",
-      "plaintextSha256": "c99c82604229e4c6b25127b45d0acd845fe8235131f2c063d3b1dc3f5b51415c",
-      "normalizedPlaintextSha256": "065b52145388e1a006afd76484f4d3cda0e36258cedd9a79dee9c28c7e8ac55e"
+      "plaintextSha256": "1fdb7c542d9fca3e22b063e744c4e10ae1881e9555549ee175666069b477c633",
+      "normalizedPlaintextSha256": "5946068ff412b15eb6dbb73df08ded7d8fce27c9fb8bb2a533263fb33ddabbf2"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "57-59 Mount Hyjal",
       "identitySha256": "df5421efcbeee50e450d5a824223e12ce7714dea872d4217afc7a31d1ad56525",
-      "plaintextSha256": "cc522cecf459f40effb62e08b69e7eed025fd013749da16d8ddb0be1cc197813",
-      "normalizedPlaintextSha256": "10d1392c7f48836b47114c5e704297a01e6e9771d97a0dff5f5c9be20f511390"
+      "plaintextSha256": "c59846ec644f07426b33962ae54a1cdadf6178ca619134499583a4e31736dae5",
+      "normalizedPlaintextSha256": "2bbf92ac8d1276c866ddf133c4d777775192baba60b3a34bcee9b500021d9658"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 22-30",
       "name": "22-24 Hillsbrad",
       "identitySha256": "350bc7aee591f20b96b7464cf529451e4a23e8c4c56d0c7893573390fa96f1bf",
-      "plaintextSha256": "31f371ea9e9326770d4a25595b33d9c7a1cb5afda595b5db18f00ae4b0f315dd",
-      "normalizedPlaintextSha256": "aadd25ba71db12d4a2082773fd54f6f491caa9836256be21ace5e1a15408efa1"
+      "plaintextSha256": "f2f441e00d2283cd46b9ca99adde305b310b18c58b7c87e3edcffd17b9d2cdb7",
+      "normalizedPlaintextSha256": "5efca3118639f784a9144a0511a4cdcff4e6c65fe002985125c693815d8bd0cf"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 22-30",
       "name": "24-25 Shadowfang Keep",
       "identitySha256": "5ce9c0e1c2b1ba573fa2f464b1caeac58167ad04f120f036dc828e051f2e0db8",
-      "plaintextSha256": "e93f58c320583a517f9a4048c0a468a840e365183c08c7864457ad78da5d5e4a",
-      "normalizedPlaintextSha256": "489f49741a9122305020825646e5422bd3a3ea4e6e84990289c66ab25d015cc3"
+      "plaintextSha256": "642ccc73b72d099f951e268bae469d3d330f8436b7aba3afcacdf7d96faf4544",
+      "normalizedPlaintextSha256": "f603f959222520419880726a9f5736c99e4e493d0eb87108061dfaf101b8f0f2"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 22-30",
       "name": "25-26 Southern Barrens",
       "identitySha256": "4ea4a96aa9fdb593cf233aeac01030453d27ca421ff4eefc03e0953fb58575ea",
-      "plaintextSha256": "e2f7c0b1ea65469b3579b05b2dc18f2dbcca570f0a781259e9a35378964dc43b",
-      "normalizedPlaintextSha256": "0956d05cf0f753d3da82cee3de39d2377283a646a04b674857d17e24a0f42ad6"
+      "plaintextSha256": "31988e7ee94a8c21116879b9064cf3e491e730f70baa46f72f80584f37939da7",
+      "normalizedPlaintextSha256": "adc41a300d99b950c2e2dbe0f0552e21988a21710a554cd44e1173d193ffc08f"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 22-30",
-      "name": "26-28 Ashenvale",
-      "identitySha256": "d0c7ba2bbab17440d6b9bd69420e7b842a42b9319d149d5cbfd10d34765ae5ee",
-      "plaintextSha256": "de487116ae207aae4d477fdcaa39f001a83623596d590096698f50a27d72dd31",
-      "normalizedPlaintextSha256": "7abc0057459e38eedcf6052434f570c951b7a0e42d7d66722c816ec23dfeaea5"
+      "name": "26-27 Ashenvale",
+      "identitySha256": "d3a3b987d87eed85fbf03b9d2f1ed5096cdd3988f7e18e419ff0e8e208ce2e48",
+      "plaintextSha256": "efa6feac1eac450b7601ce2698c65a20b23972d20a6994ef3572812aaec3a3a4",
+      "normalizedPlaintextSha256": "bce47e9c8a58912b70fbb4d06be2700788b7f0eaeed76fc49f7b8cd4470128aa"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 22-30",
-      "name": "28-29 Blackfathom Deeps",
-      "identitySha256": "4a728e3e4c48bf6d6360361dbbc1782b0d99c5d43d3ff79ae410e66091b4d816",
-      "plaintextSha256": "f1cd45bb5c16235259b9da0c4cf303176f5f6d6e113c0e1d1eac14b9cf42b7aa",
-      "normalizedPlaintextSha256": "34366c31154bebb75dc92c799df01f632ffb7a2bbf2afccd6be9994708929a04"
+      "name": "27-28 Blackfathom Deeps",
+      "identitySha256": "400141fb5aa4e22aafb584548db3dd19c5b03b5b930d7c112c60901155ac8336",
+      "plaintextSha256": "79867018aabb97f13e35dc3a14d71cbb951e1bc2a4a39619fc4980631490ef74",
+      "normalizedPlaintextSha256": "db20699784fff5e7216e12a1fbc5a3123b5135d25dc3f525c28b99d1dd05c507"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 22-30",
-      "name": "29-30 Thousand Needles",
-      "identitySha256": "60d3df5b2f75d856e874ec5b7be9dc24fab939840b965e4add30cee51f4c6a08",
-      "plaintextSha256": "eafd9f60ee78f285edeaee19f9f58cdb7da244a62bb82c2e1eec550c660746db",
-      "normalizedPlaintextSha256": "3a6c579ee70e0170cbcf502e8174415aade8b274b59f03d288bc6f47a52d503d"
+      "name": "28-30 Thousand Needles",
+      "identitySha256": "3061638f282c42316af441b15d78022e9d3f2e440c935406fa6e2a7f44c30933",
+      "plaintextSha256": "85424cf48155da93fc55dc35c3b4a4cae2d3522fb0643a85bf05c77810da5450",
+      "normalizedPlaintextSha256": "0b8851b09188bd76ba4b8c71463cb5b90eae029e52bd26178d7b5a8f702e0913"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "30-31 Razorfen Kraul",
       "identitySha256": "a379a3a53ed731acefb1d051c604c9af52647a68f0342441115f96456939695a",
-      "plaintextSha256": "1b120353cc17bef8c3422452c01018eb02779987ec50ab65a57338909e856e04",
-      "normalizedPlaintextSha256": "8befc3dd6c4e3a2c6567dbd4adaff0149578cc513ccb61c3a0481a595745eb54"
-    },
-    {
-      "group": "RestedXP Forever Dungeon Guide (H)",
-      "subgroup": "Dungeon Guide 30-40",
-      "name": "31-31 Gnomeregan",
-      "identitySha256": "cd9ac40d2e8811eb2da5c026ccb42f0640a4b7d77243a5c36b27794d7f5c8db0",
-      "plaintextSha256": "537b2b97070afb7c769696593b8298ed27deef580bcf28ea05e9da3023ff255c",
-      "normalizedPlaintextSha256": "8889fea5f675443a1c4542712ea1b87778ffb358a94218c5acc5a61da83df609"
+      "plaintextSha256": "9d8a973bc7a96b583f10a3171d0f09661584f6d3d7997e3371a579d2098483ba",
+      "normalizedPlaintextSha256": "e10d70f62cc2ddf3882558e18cce1b170685533f089e7da24bb06f65734ed7a8"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "31-32 Hillsbrad/Arathi",
       "identitySha256": "61f6983db6d042268a4a2fc9b612b4985a6e80723efcb3e0892f68742b6286de",
-      "plaintextSha256": "764a75514abad278a16cfdcca48ebfbfbdf20acc800efdfbc89623153962dbd1",
-      "normalizedPlaintextSha256": "d227c1ca15b8f6212e5c480083d7fde7f526958423b58b192433d590a3fbf9ed"
+      "plaintextSha256": "b7a1abf2935c43a970d964329fd2c0ffb64135802f3af40753998cd6ad22d224",
+      "normalizedPlaintextSha256": "f05278b86d9084d9633d897c8c822ede4577c9f6d320514ae8558d90eb289ddd"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "32-33 Excavation Site: Wetlands",
       "identitySha256": "75da1bf8606c833ac9cf1f641f0733f4bf74bd7f4fb73007e5305cb22ea23870",
-      "plaintextSha256": "424da3e764c66f6032e32da9560814a99d2de790bf173d45a8d4096065b03dec",
-      "normalizedPlaintextSha256": "3889db9bdb9c4bc24b3613202e375631504ff4aff805a779bd0f488a7a4b3954"
+      "plaintextSha256": "b09f0015ffc66f0d4082daf98d0ffe319077a79c5e237ff4b94fd6683f5fad41",
+      "normalizedPlaintextSha256": "c7ac5b59087141a8c185fad2a148aa1bf9a27e4975628d874b98c4768475bdfe"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "33-34 City of Dalaran",
       "identitySha256": "b078ee950be369ee1b8aeafe65c3ccee6a40f1565b93d3249bbe6892060f6a98",
-      "plaintextSha256": "c40895cb88622983ed21db57af110ee16b81a88c7731965425268d4ce3907a46",
-      "normalizedPlaintextSha256": "124828fa394af622dd8c6caa1b7461d61e8a02c0e8ae5ea8ba65f36513a33a52"
+      "plaintextSha256": "91ef83200b2be44d45cae003882be5f8183820bfc61adee140b5ef94b3eede4a",
+      "normalizedPlaintextSha256": "3ae0172648376647a0614f86aa0785d4778f127ebd0734aa96d0c89f48fa0482"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "34-35 Shimmering Flats",
       "identitySha256": "e01af5ae17e678c1c0a79c6b2865adf77f0e351fda64d20077031fedd642ef69",
-      "plaintextSha256": "fb0546908131be2fb986ff45f1a564d68990cdd975180a7c66d478b97d4f871c",
-      "normalizedPlaintextSha256": "2ca68bd0e75617ad5fb009cec907db112591e613ff513b2ea4015a65f191bc63"
+      "plaintextSha256": "fa95e9638e27d97f3ab8ff080bcfc4ffa7ad8d609da6ef6b59ce6c0153a058d0",
+      "normalizedPlaintextSha256": "da4c00be6939bd7f6536f913c308e669a9245c75a6a0bf5a3239f0d0664f6d8d"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "35-37 Northern Stranglethorn",
       "identitySha256": "81c53809f987eb38fb975901d9049447acc52db41a82e0d58d47532144008ce2",
-      "plaintextSha256": "1fe6caae394f5b6983bbda8564c301ee1b792e6f195156ac64eb4e25751b36b1",
-      "normalizedPlaintextSha256": "05da11de78850a1a14c180c2a61740ccc874433e5d33ccc7d6f83f3ce002eaaa"
+      "plaintextSha256": "bd7ddd364687cc8d36c4d14469eb405425b8cd98c57d2951a027ff70577a1087",
+      "normalizedPlaintextSha256": "d47b6a27206ee0e6f65370cda753b4d737dafd3700106aabb66232fff38936dc"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "37-380_38-38 Swamp of Sorrows",
       "identitySha256": "96b7f671587a84ca9a90cf13b0f60f8d764a0d3c1afeef4e1816c4650e337fc8",
-      "plaintextSha256": "d6376871799a546faba85ed0957b99e2b1d9181f818fe8c186dec518ee7d14ec",
-      "normalizedPlaintextSha256": "0faa2c70282b014d28f2ea4df95db76d8645896896ffc23b9343ad61bf241e77"
+      "plaintextSha256": "294bd26bb212ed4fb7c46ca9bba47fcdb8f1602d99c73214d819d63208c1fc26",
+      "normalizedPlaintextSha256": "9f10bd0bb883982608e8f38311619dfff2268f2be2ad492241ec6f4827b8cb65"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
-      "name": "38-38 Dustwallow Marsh",
-      "identitySha256": "519ed2c39aa4d4a80cce72961ee448320169bfe1450a36be75aaac9e831652b2",
-      "plaintextSha256": "e66863d205f80e71f85f1f67ee8d49d24bf698a5f12c905c387a7f4e1c38c006",
-      "normalizedPlaintextSha256": "01ca0748fd89608a04a3a08475cebc092b8110e148baba05c8e1f7d5c9680bdc"
+      "name": "38-39 Dustwallow Marsh",
+      "identitySha256": "2cd5e1f84595b7707ed5182850f811dc445d7de3af593f008210236e1c914671",
+      "plaintextSha256": "59316cb25eccb2f0bd264f0c07eacc99e510fa931f918a35cfd969006868bcd4",
+      "normalizedPlaintextSha256": "ae32750bbc164ee3fd7f2d73fdd053a3f055a529e21e6f77192fdac72903ec6e"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
-      "name": "38-39 Razorfen Downs",
-      "identitySha256": "1de461bec293f319ed5caa035aec5ffc570664d975f696b23e267d254f4581ce",
-      "plaintextSha256": "6723ea14732674bc2a23a81dc55e1dc4036dcc8746f128601997759aac60d235",
-      "normalizedPlaintextSha256": "dcd3d49ea97b89975f6be5518769d7fda28b59d77e611fc749505f0b66f051e5"
+      "name": "39-39 Razorfen Downs",
+      "identitySha256": "8791e8a765472390515a988005c8c3e63750852ed0197d079881eeb9d7e24520",
+      "plaintextSha256": "44055461c43498315bc2292f5af0d7806480d1bf21636aee23a2ba887c30a070",
+      "normalizedPlaintextSha256": "a06553fc5ff3c60d11fa1502879409b16bcc6c224b228b1281b593e9d583e460"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "39-39 Alterac/Arathi",
       "identitySha256": "790a9d28dff8ed680eb3dfb444c1e76105ab564c8f52780887e71603b652ad87",
-      "plaintextSha256": "f41e1a49eaa03a4eb8aa8a810d8e61f12cd77a55756f204be99c07aa462fdffe",
-      "normalizedPlaintextSha256": "3885598901a56604e2d318d3c523ca835018c04dfbb51059f08e5a654f68160a"
+      "plaintextSha256": "cf1d96d9b59d064dc820ed726b250dd68945f33636c60a43dc54747d47ffeb43",
+      "normalizedPlaintextSha256": "82922a406f666e11d504292bd2fd483538667e2c96a13b4410a82a1a80b258f5"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 30-40",
       "name": "39-40 Badlands",
       "identitySha256": "f2c970f16840e9093ad9f733720b6ebdbef28d70809a810f53fb52c13a4ff168",
-      "plaintextSha256": "330b1297f508356a09fc18020a5ab44f37384cdb06cdaa2e7f6046c75f77c645",
-      "normalizedPlaintextSha256": "f548f63c040f89bbe8d5bb957862e37136b1064e5d070fa3eff06e86c2351906"
+      "plaintextSha256": "d4e3eb95fdf033e637108d10b1b424cca7a77410f046f8316a9e1c7e038d6d0a",
+      "normalizedPlaintextSha256": "e0d48a4c54fdceda37b567b31176cf956b8a662f00e40a3ef2ef7308a8d0eeb9"
+    },
+    {
+      "group": "RestedXP Forever Dungeon Guide (H)",
+      "subgroup": "Dungeon Guide 30-40",
+      "name": "39-40 Drowned City",
+      "identitySha256": "57eca46ece9063febf107097bba005a4870d62d13329d552d5d282f6e9a66107",
+      "plaintextSha256": "a6f38c015470acceec77f11802b9c1a6959b1921dfff41b25bdfdcf51f25ea40",
+      "normalizedPlaintextSha256": "3be450259ab04258db5d0fbad59f0aad394dd48ad88de36683d73332c96add02"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 40-50",
       "name": "40-42 Riverglades I",
       "identitySha256": "95f1ecff92f4f652efa6c16a93cc5fc06f66eb266f36f57c186a810ac5ea7a6d",
-      "plaintextSha256": "c44102c67f109e3767214f78f78169f23e18ba56e626771a70f8eb448f976d0a",
-      "normalizedPlaintextSha256": "3e5e6aa9c8407adcbf4e46ec675268c9e886ebd8bb9e2bc617b30085705cbed5"
+      "plaintextSha256": "1d66c4b24a813e3b94c0ccd5d1a2928ec6bec87dd2097adbd0bb497ffa9ad21d",
+      "normalizedPlaintextSha256": "b1bc738aced4190e9fa680f5d80da34bada035fbe7b706b71fcba972136cb89b"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 40-50",
-      "name": "42-42 Stranglethorn Vale",
-      "identitySha256": "c5f27f1f19b5a79be15ae879f4e0e344a8f93b96c4d6d1997e5c658487c7749c",
-      "plaintextSha256": "c856a96fce24518a10f436a5482df72d5ed95894c43257660b72dde9deccf775",
-      "normalizedPlaintextSha256": "db0cd837bc92f5b90f824030eef59c067feedc3f693645730c3e7d0f7e3169df"
+      "name": "42-43 Stranglethorn Vale",
+      "identitySha256": "661b2a9ce733ea6745f9642d03f45ddf87c86a72a64db0617007201643c773a1",
+      "plaintextSha256": "eae242047a22abb7777e1ed52aeedd349df8ef258030319a785a663a72b99c6f",
+      "normalizedPlaintextSha256": "7d9e85c656ece7a85ce0f8488b71fa0f0df7fbe75d06553e8a406b2e4e90e0ba"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 40-50",
-      "name": "42-43 Tanaris/Dustwallow",
-      "identitySha256": "b4bf495d7cfc8c64d6bc65e1c4dfb6cc70ca55305c5eb80103d077542a830563",
-      "plaintextSha256": "95d5fb61ab4eb25ad177f3d170f551dd782b1c70da394430bb8d9ca41c3bc9fc",
-      "normalizedPlaintextSha256": "385cf3ccdca103b0f3c3158ca393574014bb999c2e04b3c2666c514fd22c9b41"
+      "name": "43-44 Tanaris/Dustwallow",
+      "identitySha256": "d22b381ae5ec236a53ad05a7830e601199f323d5215dc45fb01c0c638c2f5b61",
+      "plaintextSha256": "5911fead45652a891c85468f4745a061fe973cfd98d4ef26c3e9fcaf422f9896",
+      "normalizedPlaintextSha256": "64242dfde465628e545084e34fd6b3f3574076bb7bb3c4d6b560dc13fb3706a9"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 40-50",
-      "name": "43-44 Riverglades II",
-      "identitySha256": "0cacf439e1fb9bf07a3becb540d2bd5b12ba9ad5c906abd02bfcce21df2b5479",
-      "plaintextSha256": "e63515e51c3791c0820b582bdf5debff291650c496ab41589f4b5b4371ff7a51",
-      "normalizedPlaintextSha256": "aa5acee10ced4b8fc5eed6f36734b1cd24212cea496201b4327f83e664f60862"
+      "name": "44-45 Riverglades II/Krol'dok",
+      "identitySha256": "fdab9ff59b8e9085a7b89c6e570d4ab2c32d7c85b6f585ea86a84c02a1974334",
+      "plaintextSha256": "8224d65cb51a1e7d2d62c0c4a07fff0cf63e890542c75bfed5dc084cd6ae4e3b",
+      "normalizedPlaintextSha256": "52171e8c5162359371a755d4087c3f1b71b8ba40b51309afe145f25af9922937"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 40-50",
-      "name": "44-45 Feralas",
-      "identitySha256": "9fd2d78db99274245ca266306dcd6f78a776624d634c0fcfb54630e50d9ca76a",
-      "plaintextSha256": "8e57679db33da63ee4c8cd9fbf19ddeb14544f288c7fb6304e0b82bf1b0e14e1",
-      "normalizedPlaintextSha256": "991a396ecccd30ef4cc87027726be855c1de2391dcd461146fd0b717e09e5ceb"
+      "name": "45-46 Feralas",
+      "identitySha256": "b21fc4506245c3b52a1ba910c0ac95be89f4427e8d39925c24d9653dcf17f376",
+      "plaintextSha256": "1605edb3516bfad61a0ae917e64cf9bed19d65067bf31b7d7f656dd5a63257f3",
+      "normalizedPlaintextSha256": "86917d57c4979382030b05627047fc168c40f5c4cee2e166cd77a8d39e094483"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 40-50",
-      "name": "45-46 Southern Stranglethorn",
-      "identitySha256": "f154c438b2e46ad1c16e119567c1c216b379981adfa1debd03e24bc67650389d",
-      "plaintextSha256": "4ed89916be1506efa5c430796f72025fbcb3ce9f586d9fc594d415dd8ffda231",
-      "normalizedPlaintextSha256": "f0341e170111305a43b7c838e94438c935ded4078b9489651e7846c9a9488aea"
+      "name": "46-47 Southern Stranglethorn",
+      "identitySha256": "7bb54f324186ea76f7ecfbd0e081ac08959345f92e187360bbc47dc2838986eb",
+      "plaintextSha256": "257647b4fec6bba6a4eed31240c069755033532cbb66f66949604834e8904e27",
+      "normalizedPlaintextSha256": "3b933cf50caa5d150aafcc6ee168f1adfe63372c23745f95665d5d173a1008d2"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 40-50",
-      "name": "46-48 Tanaris",
-      "identitySha256": "625a0f32e6e81082804ecca509feab6f2b541cd419d7767c5b69b9dfbcc3cb10",
-      "plaintextSha256": "9f6fd7aaa68d379207e5906151ffbab71edb5dfdb31d760f4b1cbeb2ecdb17d5",
-      "normalizedPlaintextSha256": "beca2482519bad34402327b284a78e06b728a51836a7170dea04ed82cae64c29"
+      "name": "47-48 Tanaris",
+      "identitySha256": "6e23115b26d2ffd104470a510f13a300948ee733ff569956c29e9a1a40b7400f",
+      "plaintextSha256": "33db47a62ea1648acb9232f1f1d9294913cfd728c8711ca5fda439464b3009d7",
+      "normalizedPlaintextSha256": "54e9cc4bd4073ee8b77fdf2e02574f67ea9fafca7f14e60a4b3a0f5640a4d26c"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 40-50",
-      "name": "48-48 Zul'Farrak",
-      "identitySha256": "85bd5a4eb92626abc472926b9b390f9fc6d6fc40b693ff23782dd0f6c30b3341",
-      "plaintextSha256": "6c3511e7081b7bdc03a28d7826a369e9d7acc93beccdda343e7c1c9facb4f8c5",
-      "normalizedPlaintextSha256": "2143f7035d1331aa9334ad058dca2af416ed4a3908e584d2873d873806258f3a"
+      "name": "48-49 Zul'Farrak",
+      "identitySha256": "f6525b638c56107e5726f381059779be26d1e53682906240569905a2c709aac5",
+      "plaintextSha256": "99199461182e11cbd424af1a931430342b79413d3ef9b49f2755bc1cc60b2b70",
+      "normalizedPlaintextSha256": "2b23993a32cfbb3d9f5c974114c56d37c02013573d75aeebdb5aee841043e522"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 40-50",
-      "name": "48-49 The Hinterlands",
-      "identitySha256": "32c8de3bd4caf56c4f4468dabfada9b030a7b161155cc505fcb1b04c7a833331",
-      "plaintextSha256": "2f635bdcb6477dcaa0e4f07c5593f0d4632826b3308e20faebb5f9ab26cc799d",
-      "normalizedPlaintextSha256": "0e075f6f0dfcef4cd7e6154c212d15380fbe4b8fcc33e66895084508b1a11a95"
-    },
-    {
-      "group": "RestedXP Forever Dungeon Guide (H)",
-      "subgroup": "Dungeon Guide 40-50",
-      "name": "49-50 Maraudon",
-      "identitySha256": "784330bdd05b310261464d0ab4a368432029a83f181976ed73e5da93caf596d9",
-      "plaintextSha256": "01b8d3b465dc344b3912ded6b4d1087c53b721db566c8fa6e77b8cb082f46d0a",
-      "normalizedPlaintextSha256": "99115cde0303d38ec9bbf39d00ac45105c195a2b61e5291715f47a61c8cff3a4"
-    },
-    {
-      "group": "RestedXP Forever Dungeon Guide (H)",
-      "subgroup": "Dungeon Guide 40-50",
-      "name": "50-50 Un'goro",
-      "identitySha256": "37939c529bcc38bae4ef498f3ca8935071a2714864d0b4c309d909357628da3a",
-      "plaintextSha256": "19924f41ef1fa7a0292b67ba96ce68fdee6c1f8a43b13355e61d33c005db7290",
-      "normalizedPlaintextSha256": "4d366a1ce83a9d3e7b7bdfabcfcfa599b70ec31d0187b921ecd813d781204657"
+      "name": "49-50 The Hinterlands",
+      "identitySha256": "e81d74a7e38c9d9afb2fa43037f72fdef999b84da62b6f823c9bb7705d15e222",
+      "plaintextSha256": "a0ce388a49afd2b9af8c02888fb1f093008204039176b609d81acb5a9aca0554",
+      "normalizedPlaintextSha256": "9e74a189df77fd98c4b277ffd82584738112d63827aad217bdf54bb6a78a3e59"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
-      "name": "50-51 Stranglethorn/Blasted Lands",
-      "identitySha256": "1bf8d22ae1fcce19078022112a1001b870c6c3e4fc95b61dba2fb6b1af507de7",
-      "plaintextSha256": "f32b26671cc5477452263f3b6baff1db234904ebd0798dc286c87f02fdbea83d",
-      "normalizedPlaintextSha256": "04a9b9bbb3a09bb43d494f9c0d81fc9bc0525985b4a9e94f03353834c2a8c05a"
+      "name": "50-51 Maraudon",
+      "identitySha256": "8c5cba5d1d76a08353280dc6e81601650e8ab1a8bebb5e671ac799246dffa49b",
+      "plaintextSha256": "c0e04b21720fb00f272b99e44f643bb9a005e70a16d19d8c5e43a2749d84a902",
+      "normalizedPlaintextSha256": "2c3634fe8e244505d314c326e9a8afc9afd3a388461832feebafc7506e25b389"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
-      "name": "51-52 Searing Gorge/Burning Steppes",
-      "identitySha256": "32c3e7e146d7dbb384e7fdcc16e665d3a09899651062eac225dc00b316b5d311",
-      "plaintextSha256": "bad64c6fdfc031d03cb513757af09e9f4e7d2b56a42dc9ee9636a59cd57256a5",
-      "normalizedPlaintextSha256": "b2f5ea6feec28386d27d3bdd83522eeeb732f6955004f3dc734d509d0aeb1275"
+      "name": "51-52 Alcaz Prison",
+      "identitySha256": "a288492cdb3611f105cad17a1b3a2f8080645dc68b17b1c08f413014991fb4bd",
+      "plaintextSha256": "1787e14cbca592daef4e153a987553a6b28c7d12372c0fa3f79b54844fd8ddd4",
+      "normalizedPlaintextSha256": "898ad77e3c12afc43cb01180c5a38d5e0d8c56d80784c96cd654bb2179afce7f"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
-      "name": "52-53 Azshara",
-      "identitySha256": "3930438f368295ef390a314f48f7512917b21a32001b7c04a265fd96a9a714da",
-      "plaintextSha256": "fd318db68e21516aef4c631b6afcb75792a2112c1ff449bed7f03a5fc81cace5",
-      "normalizedPlaintextSha256": "4abe2e1b0dcdc8332189beb498d43fcb22d192634a84dd957afa75767a6a14f9"
+      "name": "52-53 Searing Gorge",
+      "identitySha256": "6c61e40930b0a02f77686fb743ced6f6a8bfacc2ea1d286d7a2c43c186de8490",
+      "plaintextSha256": "ddf1e15e83682d51f07d1ad10760073835ab8daf28b7d11ea4590aa4975a8e06",
+      "normalizedPlaintextSha256": "030362b2865ba610607a62bb52f6f869ffe1b0cf67cec1d1be0a16a7fa6822f3"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
-      "name": "53-54 Felwood",
-      "identitySha256": "51778a416b009a8a712b214d8b5e7db3fbaafb2a168a54cb20c728e0dedaf093",
-      "plaintextSha256": "7380342deab7adf0ddfa9ef960448306d4e8ae86f9011b0a6f3bbfec2e4c6b90",
-      "normalizedPlaintextSha256": "bb1a07f3dcc258cbd96ba4e523aec750f54238e0bf8d5135413c76b9c05a7e08"
+      "name": "53-54 Azshara",
+      "identitySha256": "b05811f5155ce764503deb363e2138082f0df61624a77022a4deeb2a219fa08b",
+      "plaintextSha256": "790a1b64dbcb04323c943de55fd182020c659802df9c6cfa6433935158c2f29e",
+      "normalizedPlaintextSha256": "feb3f36f47ef66a877e7e8307ff7ebfdab5587c66720145f21f5be2f9829b777"
+    },
+    {
+      "group": "RestedXP Forever Dungeon Guide (H)",
+      "subgroup": "Dungeon Guide 50-60",
+      "name": "54-54 Felwood/Winterspring",
+      "identitySha256": "ed185be2dbd999fb0dd7d2ad32a56f55f34f8b480386e37d8cc853bf5b96010f",
+      "plaintextSha256": "34d794b5b35181860315e2cf61a3ecb098a9b5d926cad7012c786bf20347414d",
+      "normalizedPlaintextSha256": "c84f662ab244229f2036df3f37923a8f3e961ffdb055a54c888d8b1d580d62f4"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "54-55 Un'Goro Crater",
       "identitySha256": "7195c35defd2a63ea7dd6f4523f1347bbcb77ecfe6e83e911e498e6ae90aa820",
-      "plaintextSha256": "a5bb9fd03fceac39f14d2d2b324db0e487e93374c94f69263d2a4e0f1ea35ef9",
-      "normalizedPlaintextSha256": "f99096b07dd0c1bdc16c3402296b70b6c9f5d5f6a2100ce6c191c26cded14d60"
-    },
-    {
-      "group": "RestedXP Forever Dungeon Guide (H)",
-      "subgroup": "Dungeon Guide 50-60",
-      "name": "55-55 Felwood/Winterspring",
-      "identitySha256": "007a86b081e26fad7d24ba16e5af0a3d993f0f2bb32d03415da0e2fa76ee8a29",
-      "plaintextSha256": "75a56794a148a6816209db85aab904a1227b9d8838add03d9c76742398d711a0",
-      "normalizedPlaintextSha256": "06d59173cad62707eb020b726720939ce2a27bb683ae6ee70bf2ec0c8cb5d010"
+      "plaintextSha256": "cba7be5eb569cc028a17439332e659583b59ad8a3aca19df6aea6e1ac08c6097",
+      "normalizedPlaintextSha256": "0ee7dae3334902eb0061acbc337330ca579a11bf0ae0ac4794f938b56204a46b"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "55-56 Blackrock Depths",
       "identitySha256": "60914f55f96ea562d18fd443a60118fafdb8e541336ae8617b2fde55464b7cf9",
-      "plaintextSha256": "4e309659d27f303bebbc4b68f7f537b47efb179f69b7cfe23be4c3c309a44086",
-      "normalizedPlaintextSha256": "aa1b1cd2869aaeb7e166dde9fb19f7e422ca4094f2881fd5003ca89533d2891d"
+      "plaintextSha256": "3b880d572c8b3164c41b1553fb9f534a45c065af8d8132b3a61c7e28546c8b45",
+      "normalizedPlaintextSha256": "884fb021c1efcca9ce760869b0d9d0b53519c5def302ab6619d028ea1ff39bdc"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "56-57 Western PL",
       "identitySha256": "298cf0e7b219f591560ae676e4c9b48d878d0c952cf953359ff6036f6e099c19",
-      "plaintextSha256": "063073eeaf3a78235c27c4c353cd967ba69ed72c368a9584eda3593c99d1b5b3",
-      "normalizedPlaintextSha256": "9533efe924004d6cc61cc0c64803a6b133501a349be62e6428141d1ede93c56e"
+      "plaintextSha256": "debd0fc7a2b40e124bee5f85f2868e46b5495d51e8e7bc2017f80569a6016fe7",
+      "normalizedPlaintextSha256": "64596c823752254e7420509ceff811f6861c3b0ce1994fc42924f71afe407516"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "59-59 Winterspring/Silithus I",
       "identitySha256": "b1f7bf98fcd2c9f672cc8fe2c2eb8d0c340542aa1d1f56589c6b9af5f8e51519",
-      "plaintextSha256": "91e9796e68d6ba87b302fc65cee66460df9b75061159524ed62ad28e77d5d7af",
-      "normalizedPlaintextSha256": "b8ee6936c73fcb59f033f19d92b7c9f93bc5cfb845f34ace0ccb84e7a8f4e1ce"
+      "plaintextSha256": "d5ae453a737c11cf4c75633f17666fb72cdd08a4298fd829d946d8afcb18c308",
+      "normalizedPlaintextSha256": "7687bf566acba115bbd57a770d505885b8ca8309d5a3c389495eeba2703e6ff6"
     },
     {
       "group": "RestedXP Forever Dungeon Guide (H)",
       "subgroup": "Dungeon Guide 50-60",
       "name": "59-60 Winterspring/Silithus II",
       "identitySha256": "6f69993fd49fc3ca484212546056c373146e2867222f01b252d8f37b591f6a87",
-      "plaintextSha256": "a90c36e7992c683b9c7cde135a92e7157395a61294920d181c3cbf7e18ae9415",
-      "normalizedPlaintextSha256": "b702ee3bbbc82cfe9a4a59bb3e7f71c7b00f7aa9b57b28a34508ed2d0a7a948e"
+      "plaintextSha256": "e921fccc885d968079815d2ccf282d8f5bbc70c9d8c887bf0bfae08e93ba1883",
+      "normalizedPlaintextSha256": "0df22cfede3bba97b8bfdb09bf4c84d2303580491359112dd5d1cbe550f0565e"
     }
   ]
 }
